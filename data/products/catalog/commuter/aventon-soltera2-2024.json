@@ -1,0 +1,81 @@
+{
+  "product_id": "aventon-soltera2-2024",
+  "brand": {
+    "name": "Aventon",
+    "slug": "aventon"
+  },
+  "model": "Soltera.2",
+  "year": 2024,
+  "category": "commuter",
+  "pricing": {
+    "msrp": 1299,
+    "msrp_currency": "USD",
+    "price_tier": "budget"
+  },
+  "classification": {
+    "us_class": 1
+  },
+  "motor": {
+    "type": "rear_hub",
+    "brand": "Aventon",
+    "nominal_watts": 500,
+    "peak_watts": null,
+    "torque_nm": null
+  },
+  "throttle": {
+    "equipped": false
+  },
+  "battery": {
+    "capacity_wh": 360,
+    "voltage": 36,
+    "removable": false
+  },
+  "range": {
+    "claimed_min_miles": null,
+    "claimed_max_miles": 46
+  },
+  "speed": {
+    "top_assisted_mph": 20
+  },
+  "frame": {
+    "material": "aluminum",
+    "style": null,
+    "max_rider_weight_lbs": null
+  },
+  "weight": {
+    "bike_lbs": 42
+  },
+  "wheels": {
+    "size_inches": 700
+  },
+  "brakes": {
+    "type": "mechanical_disc"
+  },
+  "drivetrain": {
+    "speeds": 7
+  },
+  "display": {
+    "equipped": true
+  },
+  "media": {
+    "images": []
+  },
+  "availability": {
+    "status": "in_stock",
+    "direct_purchase_url": "https://www.aventon.com/products/aventon-soltera-2-ebike",
+    "regions": [
+      "US"
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-01-27T17:42:26.696Z",
+    "updated_at": "2026-01-27T17:42:26.696Z",
+    "data_sources": [
+      {
+        "name": "manual",
+        "last_verified": "2026-01-27"
+      }
+    ],
+    "completeness_score": 83
+  }
+}

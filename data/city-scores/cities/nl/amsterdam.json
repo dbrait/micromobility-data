@@ -1,0 +1,154 @@
+{
+  "city_id": "nl-amsterdam",
+  "name": "Amsterdam",
+  "country_code": "NL",
+  "country": "Netherlands",
+  "state_province": "North Holland",
+  "population": 921402,
+  "coordinates": {
+    "lat": 52.3676,
+    "lng": 4.9041
+  },
+  "overall_score": 94,
+  "grade": "A+",
+  "data_completeness": 82,
+  "confidence": "high",
+  "category_scores": {
+    "infrastructure": {
+      "score": 98,
+      "completeness": 100,
+      "factors": {
+        "bike_lane_km": 767,
+        "bike_lane_km_per_capita": 8.3,
+        "protected_lanes_pct": 85,
+        "bike_parking_spots": 250000,
+        "bike_parking_per_capita": 2714,
+        "charging_stations": 45,
+        "bike_share_stations": 300,
+        "network_connectivity": 95
+      }
+    },
+    "safety": {
+      "score": 88,
+      "completeness": 80,
+      "factors": {
+        "cyclist_fatalities_per_100k": 0.8,
+        "cyclist_injuries_per_100k": 85,
+        "traffic_calming_score": 90,
+        "speed_limit_avg": 30,
+        "perceived_safety_score": 92
+      }
+    },
+    "regulatory": {
+      "score": 95,
+      "completeness": 100,
+      "jurisdiction_id": "nl",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 25,
+        "max_power_watts": 250,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "age_restriction": 0,
+        "regulatory_clarity_score": 95
+      }
+    },
+    "geography": {
+      "score": 85,
+      "completeness": 75,
+      "factors": {
+        "avg_elevation_change_m": 5,
+        "hilliness_score": 5,
+        "city_area_km2": 219,
+        "avg_commute_distance_km": 7.5,
+        "density_per_km2": 4208,
+        "compactness_score": 90
+      }
+    },
+    "weather": {
+      "score": 72,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 250,
+        "avg_annual_precipitation_mm": 838,
+        "rainy_days_per_year": 132,
+        "avg_temp_summer_c": 17.5,
+        "avg_temp_winter_c": 3.5,
+        "snow_days_per_year": 10,
+        "extreme_heat_days": 2,
+        "extreme_cold_days": 5,
+        "avg_wind_speed_kmh": 18
+      }
+    },
+    "culture": {
+      "score": 100,
+      "completeness": 100,
+      "factors": {
+        "bike_mode_share_pct": 36,
+        "ebike_mode_share_pct": 8,
+        "bike_shops_per_100k": 25,
+        "ebike_dealers_per_100k": 12,
+        "cycling_events_per_year": 45,
+        "advocacy_groups": 15,
+        "bike_friendly_employers_pct": 85,
+        "public_perception_score": 98
+      }
+    },
+    "cost_practicality": {
+      "score": 92,
+      "completeness": 80,
+      "factors": {
+        "monthly_parking_cost_usd": 450,
+        "gas_price_per_liter_usd": 2.10,
+        "public_transit_monthly_usd": 100,
+        "bike_theft_rate_per_100k": 850,
+        "secure_storage_availability": 85,
+        "ebike_purchase_incentives": true,
+        "incentive_amount_usd": 500
+      }
+    }
+  },
+  "highlights": [
+    "World-leading bike infrastructure (98/100)",
+    "Exceptional bike culture - 36% mode share",
+    "Excellent regulatory environment",
+    "Strong traffic calming measures",
+    "High density of bike shops and services"
+  ],
+  "challenges": [
+    "High bike theft rate",
+    "Rainy climate limits rideable days",
+    "Windy conditions can be challenging"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "GeoNames",
+        "url": "https://www.geonames.org/2759794",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "City of Amsterdam",
+        "url": "https://www.amsterdam.nl/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "city_id": "de-berlin",
+  "name": "Berlin",
+  "country_code": "DE",
+  "country": "Germany",
+  "state_province": "Berlin",
+  "population": 3677472,
+  "coordinates": {
+    "lat": 52.5200,
+    "lng": 13.4050
+  },
+  "overall_score": 82,
+  "grade": "A",
+  "data_completeness": 78,
+  "confidence": "medium",
+  "category_scores": {
+    "infrastructure": {
+      "score": 78,
+      "completeness": 100,
+      "factors": {
+        "bike_lane_km": 1500,
+        "bike_lane_km_per_capita": 4.1,
+        "protected_lanes_pct": 40,
+        "bike_parking_spots": 120000,
+        "bike_parking_per_capita": 326,
+        "charging_stations": 55,
+        "bike_share_stations": 450,
+        "network_connectivity": 72
+      }
+    },
+    "safety": {
+      "score": 75,
+      "completeness": 80,
+      "factors": {
+        "cyclist_fatalities_per_100k": 1.0,
+        "cyclist_injuries_per_100k": 120,
+        "traffic_calming_score": 75,
+        "speed_limit_avg": 35,
+        "perceived_safety_score": 72
+      }
+    },
+    "regulatory": {
+      "score": 90,
+      "completeness": 100,
+      "jurisdiction_id": "de",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 25,
+        "max_power_watts": 250,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "regulatory_clarity_score": 92
+      }
+    },
+    "geography": {
+      "score": 82,
+      "completeness": 75,
+      "factors": {
+        "avg_elevation_change_m": 35,
+        "hilliness_score": 15,
+        "city_area_km2": 891,
+        "avg_commute_distance_km": 10,
+        "density_per_km2": 4127,
+        "compactness_score": 75
+      }
+    },
+    "weather": {
+      "score": 65,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 230,
+        "avg_annual_precipitation_mm": 570,
+        "rainy_days_per_year": 105,
+        "avg_temp_summer_c": 19,
+        "avg_temp_winter_c": 1,
+        "snow_days_per_year": 25,
+        "extreme_heat_days": 5,
+        "extreme_cold_days": 20,
+        "avg_wind_speed_kmh": 13
+      }
+    },
+    "culture": {
+      "score": 88,
+      "completeness": 85,
+      "factors": {
+        "bike_mode_share_pct": 18,
+        "ebike_mode_share_pct": 4,
+        "bike_shops_per_100k": 15,
+        "ebike_dealers_per_100k": 8,
+        "advocacy_groups": 18,
+        "public_perception_score": 85
+      }
+    },
+    "cost_practicality": {
+      "score": 82,
+      "completeness": 75,
+      "factors": {
+        "monthly_parking_cost_usd": 180,
+        "gas_price_per_liter_usd": 1.85,
+        "public_transit_monthly_usd": 86,
+        "bike_theft_rate_per_100k": 950,
+        "secure_storage_availability": 70,
+        "ebike_purchase_incentives": false
+      }
+    }
+  },
+  "highlights": [
+    "Strong bike culture with 18% mode share",
+    "Extensive bike lane network (1500 km)",
+    "Clear and supportive regulations",
+    "Large bike share network"
+  ],
+  "challenges": [
+    "Cold winters limit year-round riding",
+    "Network connectivity could improve",
+    "Large city makes some distances long"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Senate Department for Environment, Mobility, Consumer and Climate Protection",
+        "url": "https://www.berlin.de/sen/uvk/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

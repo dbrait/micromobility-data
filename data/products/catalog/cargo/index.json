@@ -1,0 +1,41 @@
+{
+  "category": "cargo",
+  "count": 5,
+  "products": [
+    {
+      "product_id": "rad-power-bikes-radwagon-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon",
+      "year": 2026,
+      "msrp": 2399
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-electric-cargo-utility-bike-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner™ Electric Cargo Utility Bike",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-plus-electric-cargo-utility-bike-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner™ Plus Electric Cargo Utility Bike",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-max-electric-cargo-utility-bike-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner™ Max Electric Cargo Utility Bike",
+      "year": 2026,
+      "msrp": 2299
+    },
+    {
+      "product_id": "aventon-abound-2026",
+      "brand": "Aventon",
+      "model": "Abound",
+      "year": 2026,
+      "msrp": 1999
+    }
+  ]
+}

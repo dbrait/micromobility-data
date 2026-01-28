@@ -1,0 +1,233 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "E-Bike Regulation",
+  "description": "Schema for e-bike regulations by jurisdiction",
+  "type": "object",
+  "required": ["jurisdiction_id", "jurisdiction_name", "jurisdiction_type", "country_code", "last_updated"],
+  "properties": {
+    "jurisdiction_id": {
+      "type": "string",
+      "description": "Unique identifier (e.g., 'us-ca', 'de', 'us-ca-san-francisco')"
+    },
+    "jurisdiction_name": {
+      "type": "string",
+      "description": "Human-readable name"
+    },
+    "jurisdiction_type": {
+      "type": "string",
+      "enum": ["country", "state", "province", "city"],
+      "description": "Level of government"
+    },
+    "country_code": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 country code"
+    },
+    "parent_jurisdiction_id": {
+      "type": ["string", "null"],
+      "description": "Parent jurisdiction for inheritance (e.g., state for city)"
+    },
+    "classification_system": {
+      "type": "object",
+      "description": "How e-bikes are classified in this jurisdiction",
+      "properties": {
+        "system_type": {
+          "type": "string",
+          "enum": ["us_three_class", "eu_epac", "custom", "none"],
+          "description": "Classification framework used"
+        },
+        "classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "class_name": {
+                "type": "string",
+                "description": "Class identifier (e.g., 'Class 1', 'EPAC', 'Speed Pedelec')"
+              },
+              "max_speed_kmh": {
+                "type": "number",
+                "description": "Maximum assisted speed in km/h"
+              },
+              "max_speed_mph": {
+                "type": "number",
+                "description": "Maximum assisted speed in mph"
+              },
+              "max_power_watts": {
+                "type": "number",
+                "description": "Maximum motor power in watts"
+              },
+              "throttle_allowed": {
+                "type": "boolean",
+                "description": "Whether throttle-only operation is permitted"
+              },
+              "pedal_assist_required": {
+                "type": "boolean",
+                "description": "Whether pedaling is required for motor assistance"
+              }
+            }
+          }
+        }
+      }
+    },
+    "where_allowed": {
+      "type": "object",
+      "description": "Where each class can legally operate",
+      "properties": {
+        "bike_lanes": {
+          "type": "string",
+          "enum": ["all_classes", "class_1_2", "class_1_only", "prohibited", "varies_locally", "not_specified"]
+        },
+        "bike_paths": {
+          "type": "string",
+          "enum": ["all_classes", "class_1_2", "class_1_only", "prohibited", "varies_locally", "not_specified"]
+        },
+        "multi_use_trails": {
+          "type": "string",
+          "enum": ["all_classes", "class_1_2", "class_1_only", "prohibited", "varies_locally", "not_specified"]
+        },
+        "roads": {
+          "type": "string",
+          "enum": ["all_classes", "class_1_2", "class_1_only", "prohibited", "varies_locally", "not_specified"]
+        },
+        "sidewalks": {
+          "type": "string",
+          "enum": ["all_classes", "class_1_2", "class_1_only", "prohibited", "varies_locally", "not_specified"]
+        },
+        "notes": {
+          "type": "string",
+          "description": "Additional context on where riding is allowed"
+        }
+      }
+    },
+    "helmet_requirements": {
+      "type": "object",
+      "properties": {
+        "required": {
+          "type": "string",
+          "enum": ["all_ages", "under_18", "under_16", "none", "class_3_only", "varies_locally"]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "age_requirements": {
+      "type": "object",
+      "properties": {
+        "minimum_age": {
+          "type": ["number", "null"],
+          "description": "Minimum age to operate"
+        },
+        "minimum_age_class_3": {
+          "type": ["number", "null"],
+          "description": "Minimum age for Class 3 / speed pedelecs"
+        },
+        "supervision_required_under": {
+          "type": ["number", "null"],
+          "description": "Age under which adult supervision required"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "licensing_registration": {
+      "type": "object",
+      "properties": {
+        "license_required": {
+          "type": "boolean"
+        },
+        "registration_required": {
+          "type": "boolean"
+        },
+        "insurance_required": {
+          "type": "boolean"
+        },
+        "license_type": {
+          "type": ["string", "null"],
+          "description": "Type of license if required"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "equipment_requirements": {
+      "type": "object",
+      "properties": {
+        "lights_required": {
+          "type": "boolean"
+        },
+        "reflectors_required": {
+          "type": "boolean"
+        },
+        "bell_horn_required": {
+          "type": "boolean"
+        },
+        "mirror_required": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "special_rules": {
+      "type": "object",
+      "properties": {
+        "cargo_ebikes": {
+          "type": "string",
+          "description": "Any special rules for cargo e-bikes"
+        },
+        "conversion_kits": {
+          "type": "string",
+          "description": "Rules regarding e-bike conversion kits"
+        },
+        "speed_pedelecs": {
+          "type": "string",
+          "description": "Special rules for speed pedelecs (45 km/h)"
+        },
+        "other": {
+          "type": "string"
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "accessed_date": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date",
+      "description": "When this record was last verified"
+    },
+    "effective_date": {
+      "type": ["string", "null"],
+      "format": "date",
+      "description": "When current regulations took effect"
+    },
+    "pending_changes": {
+      "type": ["string", "null"],
+      "description": "Any known upcoming regulatory changes"
+    },
+    "notes": {
+      "type": "string",
+      "description": "General notes about regulations in this jurisdiction"
+    }
+  }
+}

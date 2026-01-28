@@ -1,0 +1,603 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://micromobility-data.org/schemas/city-score.json",
+  "title": "City E-Bike Friendliness Score",
+  "description": "Schema for city e-bike friendliness scores with category breakdowns and completeness tracking",
+  "type": "object",
+  "required": [
+    "city_id",
+    "name",
+    "country_code",
+    "country",
+    "coordinates",
+    "overall_score",
+    "grade",
+    "data_completeness",
+    "confidence",
+    "category_scores",
+    "metadata"
+  ],
+  "properties": {
+    "city_id": {
+      "type": "string",
+      "description": "Unique identifier in format: country-state-city (e.g., us-ca-san-francisco)",
+      "pattern": "^[a-z]{2}(-[a-z0-9-]+)+$"
+    },
+    "name": {
+      "type": "string",
+      "description": "City display name"
+    },
+    "country_code": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 country code",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "country": {
+      "type": "string",
+      "description": "Full country name"
+    },
+    "state_province": {
+      "type": "string",
+      "description": "State, province, or region name (if applicable)"
+    },
+    "population": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "City population"
+    },
+    "coordinates": {
+      "type": "object",
+      "required": ["lat", "lng"],
+      "properties": {
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90,
+          "description": "Latitude"
+        },
+        "lng": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180,
+          "description": "Longitude"
+        }
+      }
+    },
+    "overall_score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Composite e-bike friendliness score (0-100)"
+    },
+    "grade": {
+      "type": "string",
+      "enum": ["A+", "A", "B", "C+", "C", "D", "F"],
+      "description": "Letter grade based on overall score"
+    },
+    "data_completeness": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Percentage of available data (0-100)"
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"],
+      "description": "Confidence level based on data completeness"
+    },
+    "category_scores": {
+      "type": "object",
+      "description": "Scores broken down by category",
+      "properties": {
+        "infrastructure": {
+          "$ref": "#/definitions/infrastructureCategory"
+        },
+        "safety": {
+          "$ref": "#/definitions/safetyCategory"
+        },
+        "regulatory": {
+          "$ref": "#/definitions/regulatoryCategory"
+        },
+        "geography": {
+          "$ref": "#/definitions/geographyCategory"
+        },
+        "weather": {
+          "$ref": "#/definitions/weatherCategory"
+        },
+        "culture": {
+          "$ref": "#/definitions/cultureCategory"
+        },
+        "cost_practicality": {
+          "$ref": "#/definitions/costPracticalityCategory"
+        }
+      }
+    },
+    "highlights": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key positive factors for e-biking in this city"
+    },
+    "challenges": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Key challenges or negative factors"
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["created_at", "updated_at", "sources"],
+      "properties": {
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Record creation timestamp"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "url"],
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Source name"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "description": "Source URL"
+              },
+              "accessed_at": {
+                "type": "string",
+                "format": "date-time",
+                "description": "When data was fetched"
+              }
+            }
+          },
+          "description": "Data sources used for this city"
+        },
+        "version": {
+          "type": "string",
+          "description": "Schema version used"
+        }
+      }
+    }
+  },
+  "definitions": {
+    "categoryBase": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Category score (0-100)"
+        },
+        "completeness": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Percentage of factors with data"
+        }
+      }
+    },
+    "infrastructureCategory": {
+      "allOf": [
+        { "$ref": "#/definitions/categoryBase" },
+        {
+          "type": "object",
+          "properties": {
+            "factors": {
+              "type": "object",
+              "properties": {
+                "bike_lane_km": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Total kilometers of bike lanes"
+                },
+                "bike_lane_km_per_capita": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Bike lane km per 10,000 residents"
+                },
+                "protected_lanes_pct": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Percentage of lanes that are protected/separated"
+                },
+                "bike_parking_spots": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Number of public bike parking spots"
+                },
+                "bike_parking_per_capita": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Bike parking per 10,000 residents"
+                },
+                "charging_stations": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Number of e-bike charging stations"
+                },
+                "bike_share_stations": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Number of bike share stations"
+                },
+                "network_connectivity": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "How well connected the bike network is (0-100)"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "safetyCategory": {
+      "allOf": [
+        { "$ref": "#/definitions/categoryBase" },
+        {
+          "type": "object",
+          "properties": {
+            "factors": {
+              "type": "object",
+              "properties": {
+                "cyclist_fatalities_per_100k": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Annual cyclist fatalities per 100,000 residents"
+                },
+                "cyclist_injuries_per_100k": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Annual cyclist injuries per 100,000 residents"
+                },
+                "traffic_calming_score": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Prevalence of traffic calming measures (0-100)"
+                },
+                "speed_limit_avg": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Average urban speed limit in km/h"
+                },
+                "perceived_safety_score": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Survey-based perceived safety (0-100)"
+                },
+                "helmet_law": {
+                  "type": "boolean",
+                  "description": "Whether helmet is required for e-bike riders"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "regulatoryCategory": {
+      "allOf": [
+        { "$ref": "#/definitions/categoryBase" },
+        {
+          "type": "object",
+          "properties": {
+            "jurisdiction_id": {
+              "type": "string",
+              "description": "Link to regulation jurisdiction data"
+            },
+            "factors": {
+              "type": "object",
+              "properties": {
+                "ebike_legal_status": {
+                  "type": "string",
+                  "enum": ["fully_legal", "restricted", "limited", "unclear", "banned"],
+                  "description": "Overall legal status of e-bikes"
+                },
+                "max_speed_kmh": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Maximum allowed e-bike speed in km/h"
+                },
+                "max_power_watts": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Maximum allowed motor power in watts"
+                },
+                "bike_lane_access": {
+                  "type": "boolean",
+                  "description": "Whether e-bikes can use bike lanes"
+                },
+                "path_access": {
+                  "type": "boolean",
+                  "description": "Whether e-bikes can use multi-use paths"
+                },
+                "sidewalk_access": {
+                  "type": "boolean",
+                  "description": "Whether e-bikes can use sidewalks"
+                },
+                "road_access": {
+                  "type": "boolean",
+                  "description": "Whether e-bikes can use roads"
+                },
+                "license_required": {
+                  "type": "boolean",
+                  "description": "Whether license is required"
+                },
+                "registration_required": {
+                  "type": "boolean",
+                  "description": "Whether registration is required"
+                },
+                "age_restriction": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Minimum age to ride e-bike"
+                },
+                "regulatory_clarity_score": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "How clear and consistent regulations are (0-100)"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "geographyCategory": {
+      "allOf": [
+        { "$ref": "#/definitions/categoryBase" },
+        {
+          "type": "object",
+          "properties": {
+            "factors": {
+              "type": "object",
+              "properties": {
+                "avg_elevation_change_m": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Average elevation change across city in meters"
+                },
+                "max_elevation_m": {
+                  "type": "number",
+                  "description": "Maximum elevation in meters"
+                },
+                "min_elevation_m": {
+                  "type": "number",
+                  "description": "Minimum elevation in meters"
+                },
+                "hilliness_score": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "How hilly the city is (0=flat, 100=very hilly). Note: e-bikes excel in hilly terrain"
+                },
+                "city_area_km2": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "City area in square kilometers"
+                },
+                "avg_commute_distance_km": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Average commute distance in km"
+                },
+                "density_per_km2": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Population density per square km"
+                },
+                "compactness_score": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "How compact/bikeable the city layout is (0-100)"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "weatherCategory": {
+      "allOf": [
+        { "$ref": "#/definitions/categoryBase" },
+        {
+          "type": "object",
+          "properties": {
+            "factors": {
+              "type": "object",
+              "properties": {
+                "rideable_days_per_year": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 365,
+                  "description": "Number of days suitable for biking"
+                },
+                "avg_annual_precipitation_mm": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Average annual precipitation in mm"
+                },
+                "rainy_days_per_year": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 365,
+                  "description": "Number of days with precipitation"
+                },
+                "avg_temp_summer_c": {
+                  "type": "number",
+                  "description": "Average summer temperature in Celsius"
+                },
+                "avg_temp_winter_c": {
+                  "type": "number",
+                  "description": "Average winter temperature in Celsius"
+                },
+                "snow_days_per_year": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 365,
+                  "description": "Number of days with snow"
+                },
+                "extreme_heat_days": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 365,
+                  "description": "Days above 35°C (95°F)"
+                },
+                "extreme_cold_days": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 365,
+                  "description": "Days below -10°C (14°F)"
+                },
+                "avg_wind_speed_kmh": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Average wind speed in km/h"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "cultureCategory": {
+      "allOf": [
+        { "$ref": "#/definitions/categoryBase" },
+        {
+          "type": "object",
+          "properties": {
+            "factors": {
+              "type": "object",
+              "properties": {
+                "bike_mode_share_pct": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Percentage of trips made by bike"
+                },
+                "ebike_mode_share_pct": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Percentage of trips made by e-bike specifically"
+                },
+                "bike_shops_per_100k": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Bike shops per 100,000 residents"
+                },
+                "ebike_dealers_per_100k": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "E-bike dealers per 100,000 residents"
+                },
+                "cycling_events_per_year": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Number of cycling events/races per year"
+                },
+                "advocacy_groups": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "Number of active cycling advocacy groups"
+                },
+                "bike_friendly_employers_pct": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Percentage of employers with bike-friendly policies"
+                },
+                "public_perception_score": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Public attitude toward cycling (0-100)"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "costPracticalityCategory": {
+      "allOf": [
+        { "$ref": "#/definitions/categoryBase" },
+        {
+          "type": "object",
+          "properties": {
+            "factors": {
+              "type": "object",
+              "properties": {
+                "monthly_parking_cost_usd": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Average monthly car parking cost in USD"
+                },
+                "gas_price_per_liter_usd": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Gas/petrol price per liter in USD"
+                },
+                "public_transit_monthly_usd": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Monthly public transit pass cost in USD"
+                },
+                "bike_theft_rate_per_100k": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Annual bike thefts per 100,000 residents"
+                },
+                "secure_storage_availability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Availability of secure bike storage (0-100)"
+                },
+                "ebike_purchase_incentives": {
+                  "type": "boolean",
+                  "description": "Whether purchase incentives/rebates exist"
+                },
+                "incentive_amount_usd": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Maximum incentive amount in USD"
+                },
+                "avg_ebike_price_usd": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Average e-bike purchase price in USD"
+                },
+                "repair_shop_accessibility": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100,
+                  "description": "Ease of finding e-bike repair services (0-100)"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

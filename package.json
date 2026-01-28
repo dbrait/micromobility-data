@@ -1,0 +1,29 @@
+{
+  "name": "ebike-regulations",
+  "version": "1.0.0",
+  "description": "E-bike regulations database and lookup tools for ebikefacts.com",
+  "main": "tools/regulation-lookup.js",
+  "bin": {
+    "ebike-regs": "tools/lookup-cli.js"
+  },
+  "scripts": {
+    "serve": "node serve.js",
+    "start": "node serve.js",
+    "lookup": "node tools/lookup-cli.js",
+    "list": "node tools/lookup-cli.js list",
+    "test": "node tools/test-lookup.js"
+  },
+  "keywords": [
+    "ebike",
+    "electric-bike",
+    "regulations",
+    "micromobility",
+    "bicycle-laws"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

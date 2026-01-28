@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Bike Laws by State & City | ebikefacts.com</title>
+  <meta name="description" content="Find e-bike regulations for any US state, city, or country. Learn about Class 1, 2, 3 e-bikes, speed limits, helmet laws, and where you can ride.">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="/" class="logo">⚡ ebikefacts</a>
+        <div class="nav-links">
+          <a href="#regulations" class="nav-link">Regulations</a>
+          <a href="#classes" class="nav-link">E-Bike Classes</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">📚 Database updated January 2025</div>
+      <h1>Know Your E-Bike Laws<br>Before You Ride</h1>
+      <p class="hero-text">Search regulations for <strong id="stat-total-hero">39</strong> states, cities, and countries. Find speed limits, helmet requirements, and where you're allowed to ride.</p>
+
+      <div class="search-wrapper">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" placeholder="Search by state, city, or country..." autocomplete="off">
+        </div>
+        <div class="search-suggestions">
+          <span>Try:</span>
+          <button class="suggestion" data-search="California">California</button>
+          <button class="suggestion" data-search="New York City">NYC</button>
+          <button class="suggestion" data-search="Texas">Texas</button>
+          <button class="suggestion" data-search="Germany">Germany</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Stats -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number" id="stat-states">20</div>
+          <div class="stat-label">US States</div>
+          <div class="stat-detail">All using 3-class system</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="stat-cities">10</div>
+          <div class="stat-label">Major Cities</div>
+          <div class="stat-detail">With local ordinances</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" id="stat-countries">7</div>
+          <div class="stat-label">Countries</div>
+          <div class="stat-detail">US, EU, UK, Canada, Australia</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">2025</div>
+          <div class="stat-label">Last Updated</div>
+          <div class="stat-detail">Verified sources</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E-Bike Classes Explainer -->
+  <section class="classes-section" id="classes">
+    <div class="container">
+      <div class="section-header">
+        <h2>Understanding E-Bike Classes</h2>
+        <p>Most US states use the 3-class system. Here's what each class means:</p>
+      </div>
+
+      <div class="classes-grid">
+        <div class="class-explainer class-1">
+          <div class="class-badge">Class 1</div>
+          <h3>Pedal-Assist Only</h3>
+          <div class="class-specs">
+            <div class="spec-row">
+              <span>Max Speed</span>
+              <strong>20 mph</strong>
+            </div>
+            <div class="spec-row">
+              <span>Throttle</span>
+              <strong>No</strong>
+            </div>
+            <div class="spec-row">
+              <span>Max Power</span>
+              <strong>750W</strong>
+            </div>
+          </div>
+          <p class="class-desc">Motor assists only when pedaling. Most trail-friendly class. Allowed almost everywhere bikes are permitted.</p>
+          <div class="class-access">
+            <span class="access-tag allowed">✓ Bike lanes</span>
+            <span class="access-tag allowed">✓ Bike paths</span>
+            <span class="access-tag allowed">✓ Most trails</span>
+          </div>
+        </div>
+
+        <div class="class-explainer class-2">
+          <div class="class-badge">Class 2</div>
+          <h3>Throttle-Assisted</h3>
+          <div class="class-specs">
+            <div class="spec-row">
+              <span>Max Speed</span>
+              <strong>20 mph</strong>
+            </div>
+            <div class="spec-row">
+              <span>Throttle</span>
+              <strong>Yes</strong>
+            </div>
+            <div class="spec-row">
+              <span>Max Power</span>
+              <strong>750W</strong>
+            </div>
+          </div>
+          <p class="class-desc">Can use throttle without pedaling. Same speed as Class 1 but with throttle option for easier starts and hills.</p>
+          <div class="class-access">
+            <span class="access-tag allowed">✓ Bike lanes</span>
+            <span class="access-tag allowed">✓ Roads</span>
+            <span class="access-tag varies">~ Some trails</span>
+          </div>
+        </div>
+
+        <div class="class-explainer class-3">
+          <div class="class-badge">Class 3</div>
+          <h3>Speed Pedelec</h3>
+          <div class="class-specs">
+            <div class="spec-row">
+              <span>Max Speed</span>
+              <strong>28 mph</strong>
+            </div>
+            <div class="spec-row">
+              <span>Throttle</span>
+              <strong>No</strong>
+            </div>
+            <div class="spec-row">
+              <span>Max Power</span>
+              <strong>750W</strong>
+            </div>
+          </div>
+          <p class="class-desc">Higher speed pedal-assist for commuters. Often requires helmet and minimum age (usually 16). Limited trail access.</p>
+          <div class="class-access">
+            <span class="access-tag allowed">✓ Bike lanes</span>
+            <span class="access-tag allowed">✓ Roads</span>
+            <span class="access-tag restricted">✗ Most trails</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Regulations Section -->
+  <section class="regulations-section" id="regulations">
+    <div class="container">
+      <div class="section-header">
+        <h2>Browse Regulations by Location</h2>
+        <p>Click any location to see full details including where you can ride, helmet laws, and age requirements.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filter-bar">
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="state">US States</button>
+          <button class="filter-tab" data-filter="city">Cities</button>
+          <button class="filter-tab" data-filter="country">Countries</button>
+          <button class="filter-tab" data-filter="province">Provinces</button>
+        </div>
+        <div class="filter-actions">
+          <label class="compare-toggle">
+            <input type="checkbox" id="compare-mode">
+            <span class="toggle-switch"></span>
+            <span>Compare two locations</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Compare Panel -->
+      <div class="compare-panel" id="compare-panel">
+        <div class="compare-header">
+          <h3>⚖️ Compare Regulations</h3>
+          <button class="btn-text" id="close-compare">Clear</button>
+        </div>
+        <div class="compare-slots">
+          <div class="compare-slot" id="compare-slot-1">
+            <span class="slot-placeholder">Select first location</span>
+          </div>
+          <div class="compare-divider">vs</div>
+          <div class="compare-slot" id="compare-slot-2">
+            <span class="slot-placeholder">Select second location</span>
+          </div>
+        </div>
+        <div class="compare-results" id="compare-content"></div>
+      </div>
+
+      <!-- Results -->
+      <div class="results-info">
+        <span id="results-count">39 locations</span>
+        <span id="results-title"></span>
+      </div>
+
+      <div class="results-grid" id="results-grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Do I need a license to ride an e-bike?</h3>
+          <p>In most US states, no license is required for Class 1, 2, or 3 e-bikes. However, some states have minimum age requirements, especially for Class 3. In the EU, standard pedelecs (25 km/h) need no license, but speed pedelecs (45 km/h) require a moped license.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Do I need to wear a helmet?</h3>
+          <p>It varies by location. Many states only require helmets for riders under 16-18, while some require helmets for Class 3 riders of all ages. A few places like Washington state and Australia require helmets for everyone. Always check local laws.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can I ride my e-bike on trails?</h3>
+          <p>Class 1 e-bikes are generally allowed on most trails where regular bikes are permitted. Class 2 and 3 often have restrictions. Many trails are managed locally, so rules can vary even within the same state. National Parks have their own rules.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>What's the difference between US and EU regulations?</h3>
+          <p>The EU limits standard e-bikes (EPAC) to 250W and 25 km/h (15.5 mph), while US allows 750W and 20-28 mph depending on class. EU "speed pedelecs" up to 45 km/h require registration and insurance. The US system is generally more permissive.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Are throttle e-bikes legal?</h3>
+          <p>Yes, in most US states as Class 2 e-bikes (limited to 20 mph). Some trails and paths may restrict throttle bikes. In the EU, throttle-only operation is generally not allowed on standard pedelecs - the motor should only assist while pedaling.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>How do I know what class my e-bike is?</h3>
+          <p>Most e-bikes sold in the US have a label stating their class. If not, check the specs: Class 1 = pedal-assist only up to 20mph, Class 2 = has throttle up to 20mph, Class 3 = pedal-assist up to 28mph. If your bike exceeds 750W or 28mph, it may not be classified as a bicycle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">⚡ ebikefacts.com</div>
+          <p>Comprehensive e-bike information for riders worldwide. Our mission is to help you ride legally and safely.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <a href="#regulations">Regulations Database</a>
+          <a href="#classes">E-Bike Classes</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-links">
+          <h4>Coverage</h4>
+          <p>20 US States</p>
+          <p>10 Major Cities</p>
+          <p>7 Countries</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p><strong>Disclaimer:</strong> This information is for general guidance only. Laws change frequently. Always verify current regulations with official government sources before riding. Last database update: January 2025.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Panel Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Detail Panel -->
+  <aside class="detail-panel" id="detail-panel">
+    <div class="detail-header">
+      <button class="btn-back" id="close-detail">← Back to list</button>
+      <button class="btn-share" id="share-btn">Share 🔗</button>
+    </div>
+    <div class="detail-content" id="detail-content"></div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

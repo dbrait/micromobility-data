@@ -1,0 +1,489 @@
+{
+  "metadata": {
+    "description": "E-bike regulations for countries outside the United States",
+    "schema_version": "1.0",
+    "last_updated": "2025-01-27"
+  },
+  "jurisdictions": [
+    {
+      "jurisdiction_id": "eu",
+      "jurisdiction_name": "European Union",
+      "jurisdiction_type": "country",
+      "country_code": "EU",
+      "parent_jurisdiction_id": null,
+      "classification_system": {
+        "system_type": "eu_epac",
+        "classes": [
+          {
+            "class_name": "EPAC (Electrically Power Assisted Cycle)",
+            "max_speed_kmh": 25,
+            "max_speed_mph": 15.5,
+            "max_power_watts": 250,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Speed Pedelec (L1e-B)",
+            "max_speed_kmh": 45,
+            "max_speed_mph": 28,
+            "max_power_watts": 4000,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "notes": "EU Regulation 168/2013 defines EPAC (standard e-bikes) as bicycles exempt from type approval. Speed pedelecs are classified as mopeds (L1e-B) requiring registration, insurance, and often a license. Individual member states may have additional rules.",
+      "sources": [
+        {
+          "title": "EU Regulation 168/2013",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32013R0168",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27"
+    },
+    {
+      "jurisdiction_id": "de",
+      "jurisdiction_name": "Germany",
+      "jurisdiction_type": "country",
+      "country_code": "DE",
+      "parent_jurisdiction_id": "eu",
+      "classification_system": {
+        "system_type": "eu_epac",
+        "classes": [
+          {
+            "class_name": "Pedelec",
+            "max_speed_kmh": 25,
+            "max_speed_mph": 15.5,
+            "max_power_watts": 250,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "S-Pedelec",
+            "max_speed_kmh": 45,
+            "max_speed_mph": 28,
+            "max_power_watts": 4000,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "class_1_only",
+        "bike_paths": "class_1_only",
+        "multi_use_trails": "class_1_only",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Standard pedelecs (25 km/h) treated as bicycles. S-Pedelecs must use roads, not bike paths."
+      },
+      "helmet_requirements": {
+        "required": "class_3_only",
+        "notes": "No helmet requirement for standard pedelecs. S-Pedelec riders must wear approved motorcycle helmet."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "No age limit for pedelecs. Must be 16+ with AM license for S-Pedelecs."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "Pedelecs: no requirements. S-Pedelecs require AM license, registration, insurance, and license plate."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Standard bicycle equipment requirements. Dynamo or battery lights acceptable."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules apply. Popular for commercial deliveries.",
+        "conversion_kits": "Must meet pedelec requirements. Illegal to exceed 250W/25kmh without registration.",
+        "speed_pedelecs": "Classified as mopeds. Require insurance plate, AM license (age 16+), motorcycle helmet.",
+        "other": "Walk-assist mode up to 6 km/h without pedaling is permitted on pedelecs."
+      },
+      "sources": [
+        {
+          "title": "StVZO (German Road Traffic Licensing Regulations)",
+          "url": "https://www.gesetze-im-internet.de/stvzo_2012/",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": null,
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "nl",
+      "jurisdiction_name": "Netherlands",
+      "jurisdiction_type": "country",
+      "country_code": "NL",
+      "parent_jurisdiction_id": "eu",
+      "classification_system": {
+        "system_type": "eu_epac",
+        "classes": [
+          {
+            "class_name": "E-bike (Elektrische fiets)",
+            "max_speed_kmh": 25,
+            "max_speed_mph": 15.5,
+            "max_power_watts": 250,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Speed Pedelec",
+            "max_speed_kmh": 45,
+            "max_speed_mph": 28,
+            "max_power_watts": 4000,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_only",
+        "multi_use_trails": "class_1_only",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Standard e-bikes can use all bicycle infrastructure. Speed pedelecs must use bike lanes where available, but not separate bike paths (fietspaden)."
+      },
+      "helmet_requirements": {
+        "required": "class_3_only",
+        "notes": "Helmet mandatory for speed pedelecs since 2017. Not required for standard e-bikes."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "No age restriction for standard e-bikes. Speed pedelecs require age 16+ with AM license."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "E-bikes: none. Speed pedelecs: AM license, registration (yellow plate), liability insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Standard bicycle requirements. Speed pedelecs need moped-spec mirrors."
+      },
+      "sources": [
+        {
+          "title": "RDW Netherlands - Speed Pedelec Rules",
+          "url": "https://www.rdw.nl/particulier/voertuigen/bromfiets/speed-pedelec",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2017-01-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "gb",
+      "jurisdiction_name": "United Kingdom",
+      "jurisdiction_type": "country",
+      "country_code": "GB",
+      "parent_jurisdiction_id": null,
+      "classification_system": {
+        "system_type": "custom",
+        "classes": [
+          {
+            "class_name": "EAPC (Electrically Assisted Pedal Cycle)",
+            "max_speed_kmh": 25,
+            "max_speed_mph": 15.5,
+            "max_power_watts": 250,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "all_classes",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "EAPCs can be ridden anywhere a normal bicycle can. No speed pedelec category - anything faster is a moped."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No legal requirement for any age."
+      },
+      "age_requirements": {
+        "minimum_age": 14,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "Must be 14 or older to ride an EAPC."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No requirements for compliant EAPCs. Non-compliant e-bikes are motor vehicles requiring registration."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "Front white light and rear red light required at night."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same EAPC rules apply.",
+        "conversion_kits": "Result must meet EAPC definition or becomes a motor vehicle.",
+        "speed_pedelecs": "Not a recognized category. Classified as moped/motorcycle requiring full registration, license, insurance.",
+        "other": "Throttle allowed up to 6 km/h without pedaling (walk mode). Above that, pedaling required for motor assist."
+      },
+      "sources": [
+        {
+          "title": "UK Government - Electric Bikes Rules",
+          "url": "https://www.gov.uk/electric-bike-rules",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2015-04-06",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "ca",
+      "jurisdiction_name": "Canada (Federal)",
+      "jurisdiction_type": "country",
+      "country_code": "CA",
+      "parent_jurisdiction_id": null,
+      "classification_system": {
+        "system_type": "custom",
+        "classes": [
+          {
+            "class_name": "Power-assisted bicycle (PAB)",
+            "max_speed_kmh": 32,
+            "max_speed_mph": 20,
+            "max_power_watts": 500,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "notes": "Federal definition under Motor Vehicle Safety Regulations. Provinces regulate where e-bikes can operate and other requirements. Most provinces follow the federal definition but some have additional restrictions.",
+      "sources": [
+        {
+          "title": "Motor Vehicle Safety Regulations (SOR/2010-90)",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1038/",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27"
+    },
+    {
+      "jurisdiction_id": "ca-on",
+      "jurisdiction_name": "Ontario",
+      "jurisdiction_type": "province",
+      "country_code": "CA",
+      "parent_jurisdiction_id": "ca",
+      "classification_system": {
+        "system_type": "custom",
+        "classes": [
+          {
+            "class_name": "Power-assisted bicycle",
+            "max_speed_kmh": 32,
+            "max_speed_mph": 20,
+            "max_power_watts": 500,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "varies_locally",
+        "multi_use_trails": "varies_locally",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Allowed on roads with speed limits 50 km/h or less unless otherwise posted. Municipal trails vary."
+      },
+      "helmet_requirements": {
+        "required": "all_ages",
+        "notes": "Approved bicycle or motorcycle helmet required for all e-bike riders."
+      },
+      "age_requirements": {
+        "minimum_age": 16,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "Must be 16 or older to operate an e-bike."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, plates, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "White front light, red rear light, bell or horn required."
+      },
+      "sources": [
+        {
+          "title": "Ontario Highway Traffic Act - E-bikes",
+          "url": "https://www.ontario.ca/page/e-bike-regulation",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2009-10-03",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "ca-bc",
+      "jurisdiction_name": "British Columbia",
+      "jurisdiction_type": "province",
+      "country_code": "CA",
+      "parent_jurisdiction_id": "ca",
+      "classification_system": {
+        "system_type": "custom",
+        "classes": [
+          {
+            "class_name": "Motor assisted cycle (MAC)",
+            "max_speed_kmh": 32,
+            "max_speed_mph": 20,
+            "max_power_watts": 500,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "varies_locally",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "E-bikes can use bicycle infrastructure. No riding on sidewalks."
+      },
+      "helmet_requirements": {
+        "required": "all_ages",
+        "notes": "Helmet required for all cyclists including e-bike riders."
+      },
+      "age_requirements": {
+        "minimum_age": 16,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate a motor assisted cycle."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No requirements for compliant MACs."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "Front white light and rear red light/reflector required."
+      },
+      "sources": [
+        {
+          "title": "BC Motor Vehicle Act - Motor Assisted Cycles",
+          "url": "https://www.icbc.com/vehicle-registration/specialty-vehicles/Low-powered-vehicles/Pages/Electric-bikes.aspx",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": null,
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "au",
+      "jurisdiction_name": "Australia",
+      "jurisdiction_type": "country",
+      "country_code": "AU",
+      "parent_jurisdiction_id": null,
+      "classification_system": {
+        "system_type": "custom",
+        "classes": [
+          {
+            "class_name": "Pedalec (EN 15194)",
+            "max_speed_kmh": 25,
+            "max_speed_mph": 15.5,
+            "max_power_watts": 250,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Power-assisted pedal cycle",
+            "max_speed_kmh": 25,
+            "max_speed_mph": 15.5,
+            "max_power_watts": 200,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "all_classes",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Can be ridden anywhere a bicycle can. State/territory rules vary for sidewalks."
+      },
+      "helmet_requirements": {
+        "required": "all_ages",
+        "notes": "Helmets mandatory for all cyclists in all Australian states and territories."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "No age restrictions specified federally. States may have variations."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No requirements for compliant e-bikes."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell, front white light, rear red light required."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same power limits apply.",
+        "conversion_kits": "Must meet power/speed limits.",
+        "speed_pedelecs": "Not permitted as bicycles. Would require motorcycle registration.",
+        "other": "Two categories: 250W pedelec (pedal assist only) or 200W with throttle."
+      },
+      "sources": [
+        {
+          "title": "Australian Vehicle Standards Rules",
+          "url": "https://www.ntc.gov.au/sites/default/files/assets/files/Australian-Road-Rules-Sep-2021.pdf",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": null,
+      "pending_changes": null
+    }
+  ]
+}

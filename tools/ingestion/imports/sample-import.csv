@@ -1,0 +1,11 @@
+brand,model,year,category,price,motor_type,motor_brand,motor_watts,battery_wh,battery_voltage,range_max,top_speed,weight,frame_material,frame_style,wheel_size,brake_type,speeds,has_throttle,class,url
+Lectric eBikes,XP 3.0,2024,folding,999,rear_hub,Lectric,500,480,48,65,28,64,aluminum,step_through,20,hydraulic_disc,7,yes,2,https://lectricebikes.com/products/xp-3-0
+Lectric eBikes,XP 3.0 Long-Range,2024,folding,1299,rear_hub,Lectric,500,672,48,85,28,68,aluminum,step_through,20,hydraulic_disc,7,yes,2,https://lectricebikes.com/products/xp-3-0-long-range
+Lectric eBikes,XPedition,2024,cargo,1799,rear_hub,Lectric,750,624,48,60,28,75,aluminum,step_through,20,hydraulic_disc,7,yes,2,https://lectricebikes.com/products/xpedition
+Aventon,Soltera.2,2024,commuter,1299,rear_hub,Aventon,500,360,36,46,20,42,aluminum,step_through,700c,mechanical_disc,7,no,1,https://www.aventon.com/products/aventon-soltera-2-ebike
+Aventon,Aventure.2,2024,fat_tire,1899,rear_hub,Aventon,750,720,48,60,28,77,aluminum,step_through,26,hydraulic_disc,8,yes,2,https://www.aventon.com/products/aventon-aventure-2-ebike
+Aventon,Abound,2024,cargo,1999,rear_hub,Aventon,750,720,48,50,20,95,aluminum,step_through,20,hydraulic_disc,8,yes,2,https://www.aventon.com/products/aventon-abound-ebike
+Ride1Up,Core-5,2024,commuter,1195,rear_hub,Shengyi,500,504,48,35,28,49,aluminum,diamond,27.5,hydraulic_disc,7,no,3,https://ride1up.com/product/core-5/
+Ride1Up,LMT'd,2024,commuter,1895,mid_drive,Bafang,750,720,48,50,28,62,aluminum,diamond,27.5,hydraulic_disc,8,yes,2,https://ride1up.com/product/lmtd/
+Ride1Up,Cafe Cruiser,2024,cruiser,1595,rear_hub,Geared Hub,750,720,48,55,28,65,aluminum,step_through,26,hydraulic_disc,7,yes,2,https://ride1up.com/product/cafe-cruiser/
+Velotric,Discover 2,2024,commuter,1599,rear_hub,Velotric,500,692,48,65,25,65,aluminum,step_through,27.5,hydraulic_disc,8,no,1,https://www.velotricbike.com/products/velotric-discover-2

@@ -1,0 +1,13 @@
+{
+  "category": "city",
+  "count": 1,
+  "products": [
+    {
+      "product_id": "rad-power-bikes-radtrike-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadTrike",
+      "year": 2026,
+      "msrp": 1699
+    }
+  ]
+}

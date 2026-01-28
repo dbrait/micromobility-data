@@ -1,0 +1,1679 @@
+{
+  "metadata": {
+    "description": "E-bike regulations for US states",
+    "schema_version": "1.0",
+    "last_updated": "2025-01-27"
+  },
+  "jurisdictions": [
+    {
+      "jurisdiction_id": "us-federal",
+      "jurisdiction_name": "United States (Federal)",
+      "jurisdiction_type": "country",
+      "country_code": "US",
+      "parent_jurisdiction_id": null,
+      "classification_system": {
+        "system_type": "custom",
+        "classes": [
+          {
+            "class_name": "Low-Speed Electric Bicycle",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "notes": "Federal law (Consumer Product Safety Act) defines low-speed electric bicycles for consumer product purposes. States have authority over traffic laws and where e-bikes can operate.",
+      "sources": [
+        {
+          "title": "Consumer Product Safety Improvement Act - Low-Speed Electric Bicycles",
+          "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Electric-Bicycles",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27"
+    },
+    {
+      "jurisdiction_id": "us-ca",
+      "jurisdiction_name": "California",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "varies_locally",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Class 3 e-bikes prohibited on bike paths unless local authority permits. Local jurisdictions can further restrict or allow access."
+      },
+      "helmet_requirements": {
+        "required": "class_3_only",
+        "notes": "Helmet required for all Class 3 riders regardless of age. Under 18 must wear helmet on all classes."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "No minimum age for Class 1 and 2. Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required for any class."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light and red rear reflector required for night riding."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules as standard e-bikes of equivalent class",
+        "conversion_kits": "Must meet same class requirements when installed",
+        "speed_pedelecs": "Class 3 is the highest recognized class. Faster e-bikes may be classified as mopeds.",
+        "other": "E-bike must have label indicating class, top speed, and motor wattage"
+      },
+      "sources": [
+        {
+          "title": "California Vehicle Code Section 312.5",
+          "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2016-01-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-ny",
+      "jurisdiction_name": "New York",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1 (Pedal-assist)",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2 (Throttle-assisted)",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3 (Pedal-assist)",
+            "max_speed_mph": 25,
+            "max_speed_kmh": 40,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "varies_locally",
+        "multi_use_trails": "varies_locally",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "NYC has specific rules. Class 3 limited to NYC and cities/towns that opt-in."
+      },
+      "helmet_requirements": {
+        "required": "varies_locally",
+        "notes": "Working cyclists (delivery) in NYC must wear helmet. Under 14 requires helmet on all bikes."
+      },
+      "age_requirements": {
+        "minimum_age": 16,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate any class of e-bike."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No state requirements, but NYC considered registration programs."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell or horn required. Lights required at night."
+      },
+      "sources": [
+        {
+          "title": "NY State E-Bike Law (2020)",
+          "url": "https://www.nysenate.gov/legislation/laws/VAT/1242",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2020-04-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-tx",
+      "jurisdiction_name": "Texas",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "varies_locally",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Local jurisdictions control path and sidewalk access. Class 3 restricted from paths unless posted."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state helmet requirement for e-bikes. Some cities have local requirements."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 15,
+        "supervision_required_under": null,
+        "notes": "Must be 15+ for Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No requirements."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "Front white light and rear red reflector for night riding."
+      },
+      "sources": [
+        {
+          "title": "Texas Transportation Code Chapter 551A",
+          "url": "https://statutes.capitol.texas.gov/Docs/TN/htm/TN.551A.htm",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-09-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-co",
+      "jurisdiction_name": "Colorado",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_only",
+        "multi_use_trails": "class_1_only",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "State trails generally allow Class 1 only. Local governments can open trails to Class 2. Federal lands follow federal rules."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state requirement. Local jurisdictions may have requirements."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "No minimum for Class 1 and 2. Must be 16+ for Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No requirements."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "Standard bicycle equipment requirements apply."
+      },
+      "sources": [
+        {
+          "title": "Colorado Revised Statutes 42-1-102",
+          "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2022-title-42.pdf",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2017-08-09",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-fl",
+      "jurisdiction_name": "Florida",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "all_classes",
+        "roads": "all_classes",
+        "sidewalks": "all_classes",
+        "notes": "E-bikes treated same as bicycles. Can ride anywhere bicycles are allowed unless locally prohibited."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Under 16 must wear helmet (same as bicycle requirement)."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No requirements."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front lamp and red rear lamp/reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Florida Statute 316.003(4)",
+          "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0300-0399/0316/Sections/0316.003.html",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2020-07-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-az",
+      "jurisdiction_name": "Arizona",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "varies_locally",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on paths unless local authority permits. Local jurisdictions can restrict or allow additional access."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state helmet requirement for e-bike riders of any age."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "No minimum age requirements specified in state law."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Arizona Revised Statutes 28-101",
+          "url": "https://www.azleg.gov/ars/28/00101.htm",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Arizona HB 2156 (2019)",
+          "url": "https://www.azleg.gov/legtext/54leg/1R/bills/HB2156P.htm",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-08-27",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-wa",
+      "jurisdiction_name": "Washington",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 e-bikes prohibited on shared-use paths and trails unless local authority allows. E-bikes permitted on rail-trails."
+      },
+      "helmet_requirements": {
+        "required": "all_ages",
+        "notes": "Washington requires helmets for all bicycle riders including e-bike riders (state law applies to all ages in many counties)."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light and red rear reflector required when riding at night."
+      },
+      "sources": [
+        {
+          "title": "RCW 46.04.169 - Electric-assisted bicycle",
+          "url": "https://app.leg.wa.gov/rcw/default.aspx?cite=46.04.169",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Washington State E-Bike Law HB 1315",
+          "url": "https://lawfilesext.leg.wa.gov/biennium/2019-20/Pdf/Bills/Session%20Laws/House/1315-S.SL.pdf",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-07-28",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-or",
+      "jurisdiction_name": "Oregon",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 1000,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 1000,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 1000,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on paths unless posted otherwise. E-bikes allowed on state trails where bicycles permitted. Local jurisdictions may further restrict."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Riders under 16 must wear helmet. No helmet requirement for adults."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Oregon Revised Statutes 801.258",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Oregon HB 2674 (2017)",
+          "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB2674",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2018-01-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-il",
+      "jurisdiction_name": "Illinois",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Class 3 prohibited on bike paths and trails unless allowed by local authority. Chicago has additional local regulations."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state helmet requirement. Some local jurisdictions may have requirements."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell or horn required. White front light and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Illinois Vehicle Code 625 ILCS 5/1-140.15",
+          "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K1-140.15",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Illinois HB 2907 (2019)",
+          "url": "https://www.ilga.gov/legislation/BillStatus.asp?DocNum=2907&GAID=15&DocTypeID=HB&SessionID=108&GA=101",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2020-01-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-pa",
+      "jurisdiction_name": "Pennsylvania",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "all_classes",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "E-bikes treated same as bicycles. Allowed wherever bicycles permitted unless local authority restricts. State parks and trails may have specific rules."
+      },
+      "helmet_requirements": {
+        "required": "under_12",
+        "notes": "Riders under 12 must wear helmet. No requirement for riders 12 and older."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "No minimum age requirements in state law."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell or horn audible for 100 feet required. Front white light and rear red reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Pennsylvania Vehicle Code Title 75 Section 102",
+          "url": "https://www.legis.state.pa.us/cfdocs/legis/LI/consCheck.cfm?txtType=HTM&ttl=75&div=0&chpt=1&sctn=2&subsctn=0",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Pennsylvania HB 892 (2014)",
+          "url": "https://www.legis.state.pa.us/cfdocs/billInfo/billInfo.cfm?sYear=2013&sInd=0&body=H&type=B&bn=0892",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2014-12-02",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-ma",
+      "jurisdiction_name": "Massachusetts",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on bike paths unless local authority permits. E-bikes allowed on rail trails. Boston has additional local regulations."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Riders under 16 must wear helmet. No requirement for riders 16 and older."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell required. White front light and red rear light/reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Massachusetts General Laws Chapter 90 Section 1E",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section1E",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Massachusetts H.5103 (2022)",
+          "url": "https://malegislature.gov/Bills/192/H5103",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2022-08-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-mi",
+      "jurisdiction_name": "Michigan",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on bike paths unless local authority permits. State trails allow Class 1 and 2 unless posted otherwise."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state helmet requirement for any age."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "No minimum age requirements in state law."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell or horn required. White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Michigan Compiled Laws 257.13e",
+          "url": "http://www.legislature.mi.gov/(S(xaph4klj1iuozsglnfwjj2z2))/mileg.aspx?page=GetObject&objectname=mcl-257-13e",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Michigan PA 138 of 2017",
+          "url": "http://www.legislature.mi.gov/(S(xaph4klj1iuozsglnfwjj2z2))/mileg.aspx?page=getObject&objectName=2017-HB-4781",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2017-11-02",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-ga",
+      "jurisdiction_name": "Georgia",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Class 3 prohibited on bike paths unless local authority allows. Atlanta BeltLine and other trails may have specific rules."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Riders under 16 must wear helmet."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 15,
+        "supervision_required_under": null,
+        "notes": "Must be 15+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 300 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Georgia Code 40-1-1",
+          "url": "https://law.justia.com/codes/georgia/2022/title-40/chapter-1/section-40-1-1/",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Georgia HB 454 (2018)",
+          "url": "https://www.legis.ga.gov/legislation/52095",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2018-07-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-nc",
+      "jurisdiction_name": "North Carolina",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on bike paths unless local authority permits. State trails may have individual regulations."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Riders under 16 must wear helmet."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 300 feet and red rear reflector visible from 200 feet required at night."
+      },
+      "sources": [
+        {
+          "title": "North Carolina General Statutes 20-4.01",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_20/GS_20-4.01.pdf",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "North Carolina SB 574 (2019)",
+          "url": "https://www.ncleg.gov/BillLookUp/2019/S574",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-10-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-va",
+      "jurisdiction_name": "Virginia",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Class 3 prohibited on bike paths unless local authority permits. E-bikes prohibited on sidewalks."
+      },
+      "helmet_requirements": {
+        "required": "under_15_class_3",
+        "notes": "Riders under 15 must wear helmet on Class 3 e-bikes. No helmet requirement for other classes."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 14,
+        "supervision_required_under": null,
+        "notes": "Must be 14+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Virginia Code 46.2-100",
+          "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter1/section46.2-100/",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Virginia HB 1918 (2020)",
+          "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1918",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2020-07-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-nj",
+      "jurisdiction_name": "New Jersey",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1 (Low-speed electric bicycle)",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2 (Low-speed electric bicycle)",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3 (Low-speed electric bicycle)",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "all_classes",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "E-bikes treated same as bicycles. Allowed wherever bicycles permitted. Local jurisdictions may restrict sidewalk use."
+      },
+      "helmet_requirements": {
+        "required": "under_17",
+        "notes": "Riders under 17 must wear helmet."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "No minimum age requirements in state law."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell or horn required. White front light and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "New Jersey Statutes 39:4-14.3f",
+          "url": "https://www.njleg.state.nj.us/bill-search/2018/S731",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "New Jersey S731 (2019)",
+          "url": "https://www.njleg.state.nj.us/bill-search/2018/S731/bill-text?f=S1000&n=731_R1",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-04-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-oh",
+      "jurisdiction_name": "Ohio",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on bike paths unless local authority permits. Ohio-Erie Trail and other multi-use trails may have individual rules."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state helmet requirement for any age."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "Bell or horn audible for 100 feet required. White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Ohio Revised Code 4511.01",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4511.01",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Ohio HB 250 (2019)",
+          "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-250",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-03-22",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-mn",
+      "jurisdiction_name": "Minnesota",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 1000,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 1000,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 1000,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on bike paths and trails unless local authority permits. Minneapolis and St. Paul have additional local rules."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state helmet requirement. Some cities may have local requirements."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 15,
+        "supervision_required_under": null,
+        "notes": "Must be 15+ to operate Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Minnesota Statutes 169.011",
+          "url": "https://www.revisor.mn.gov/statutes/cite/169.011",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Minnesota SF 1638 (2017)",
+          "url": "https://www.revisor.mn.gov/bills/bill.php?b=senate&f=SF1638&ssn=0&y=2017",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2017-08-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-tn",
+      "jurisdiction_name": "Tennessee",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on bike paths unless local authority permits. Nashville greenways and other trails may have specific rules."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Riders under 16 must wear helmet."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "No minimum age requirements specified in state law."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Tennessee Code 55-8-101",
+          "url": "https://law.justia.com/codes/tennessee/2022/title-55/chapter-8/part-1/section-55-8-101/",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Tennessee HB 107 (2017)",
+          "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB0107&GA=110",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2017-07-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-ut",
+      "jurisdiction_name": "Utah",
+      "jurisdiction_type": "state",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Class 3 prohibited on bike paths unless local authority permits. State and national parks may have additional restrictions."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No state helmet requirement for any age."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "No minimum age requirements in state law."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No license, registration, or insurance required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible from 500 feet and red rear reflector required at night."
+      },
+      "sources": [
+        {
+          "title": "Utah Code 41-6a-102",
+          "url": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S102.html",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Utah SB 77 (2019)",
+          "url": "https://le.utah.gov/~2019/bills/static/SB0077.html",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-05-14",
+      "pending_changes": null
+    }
+  ]
+}

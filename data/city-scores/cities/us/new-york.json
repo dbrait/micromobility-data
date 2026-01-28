@@ -1,0 +1,149 @@
+{
+  "city_id": "us-ny-new-york",
+  "name": "New York",
+  "country_code": "US",
+  "country": "United States",
+  "state_province": "New York",
+  "population": 8336817,
+  "coordinates": {
+    "lat": 40.7128,
+    "lng": -74.0060
+  },
+  "overall_score": 70,
+  "grade": "B",
+  "data_completeness": 78,
+  "confidence": "medium",
+  "category_scores": {
+    "infrastructure": {
+      "score": 68,
+      "completeness": 100,
+      "factors": {
+        "bike_lane_km": 1930,
+        "bike_lane_km_per_capita": 2.3,
+        "protected_lanes_pct": 28,
+        "bike_parking_spots": 40000,
+        "bike_parking_per_capita": 48,
+        "charging_stations": 35,
+        "bike_share_stations": 1700,
+        "network_connectivity": 62
+      }
+    },
+    "safety": {
+      "score": 52,
+      "completeness": 85,
+      "factors": {
+        "cyclist_fatalities_per_100k": 2.1,
+        "cyclist_injuries_per_100k": 220,
+        "traffic_calming_score": 55,
+        "speed_limit_avg": 40,
+        "perceived_safety_score": 48
+      }
+    },
+    "regulatory": {
+      "score": 78,
+      "completeness": 100,
+      "jurisdiction_id": "us-ny-nyc",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 40,
+        "max_power_watts": 750,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "age_restriction": 16,
+        "regulatory_clarity_score": 75
+      }
+    },
+    "geography": {
+      "score": 82,
+      "completeness": 85,
+      "factors": {
+        "avg_elevation_change_m": 45,
+        "hilliness_score": 20,
+        "city_area_km2": 783,
+        "avg_commute_distance_km": 8,
+        "density_per_km2": 10647,
+        "compactness_score": 88
+      }
+    },
+    "weather": {
+      "score": 65,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 230,
+        "avg_annual_precipitation_mm": 1270,
+        "rainy_days_per_year": 120,
+        "avg_temp_summer_c": 24,
+        "avg_temp_winter_c": 1,
+        "snow_days_per_year": 20,
+        "extreme_heat_days": 15,
+        "extreme_cold_days": 15,
+        "avg_wind_speed_kmh": 15
+      }
+    },
+    "culture": {
+      "score": 70,
+      "completeness": 75,
+      "factors": {
+        "bike_mode_share_pct": 2.8,
+        "bike_shops_per_100k": 6,
+        "advocacy_groups": 15,
+        "public_perception_score": 65
+      }
+    },
+    "cost_practicality": {
+      "score": 78,
+      "completeness": 80,
+      "factors": {
+        "monthly_parking_cost_usd": 550,
+        "gas_price_per_liter_usd": 1.20,
+        "public_transit_monthly_usd": 132,
+        "bike_theft_rate_per_100k": 450,
+        "secure_storage_availability": 45,
+        "ebike_purchase_incentives": false
+      }
+    }
+  },
+  "highlights": [
+    "Largest bike share in North America (Citi Bike)",
+    "Very high density makes biking practical",
+    "High car parking costs incentivize biking",
+    "Relatively low bike theft for city size"
+  ],
+  "challenges": [
+    "Safety is primary concern (52/100)",
+    "Dense traffic challenging for cyclists",
+    "Limited protected infrastructure relative to ridership",
+    "Cold winters with significant snow"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "NYC DOT",
+        "url": "https://www.nyc.gov/dot",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Internal Regulations Database",
+        "url": null,
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

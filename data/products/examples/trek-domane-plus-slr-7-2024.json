@@ -1,0 +1,273 @@
+{
+  "product_id": "trek-domane-plus-slr-7-2024",
+  "brand": {
+    "name": "Trek",
+    "slug": "trek",
+    "country": "USA",
+    "website": "https://www.trekbikes.com"
+  },
+  "model": "Domane+ SLR 7",
+  "model_variant": null,
+  "year": 2024,
+  "category": "road",
+  "subcategory": "endurance",
+  "intended_use": ["commuting", "fitness", "touring", "recreation"],
+  "pricing": {
+    "msrp": 12499,
+    "msrp_currency": "USD",
+    "sale_price": null,
+    "price_tier": "luxury"
+  },
+  "classification": {
+    "us_class": 1,
+    "eu_type": "epac",
+    "ul_certified": false
+  },
+  "motor": {
+    "type": "mid_drive",
+    "brand": "TQ",
+    "model": "HPR50",
+    "nominal_watts": 250,
+    "peak_watts": 300,
+    "torque_nm": 50,
+    "assist_levels": 3,
+    "cadence_sensor": true,
+    "torque_sensor": true
+  },
+  "throttle": {
+    "equipped": false,
+    "type": "none",
+    "max_speed_mph": null
+  },
+  "battery": {
+    "brand": "TQ",
+    "capacity_wh": 360,
+    "voltage": 36,
+    "cell_type": "21700",
+    "removable": false,
+    "integrated": true,
+    "dual_battery": true,
+    "second_battery_wh": 160,
+    "charge_time_hours": 2.5
+  },
+  "range": {
+    "claimed_min_miles": 40,
+    "claimed_max_miles": 80,
+    "tested_miles": 55,
+    "tested_conditions": "Rolling terrain, 165lb rider, moderate assist"
+  },
+  "speed": {
+    "top_assisted_mph": 20,
+    "top_assisted_kmh": 32,
+    "speed_limiter_adjustable": false
+  },
+  "frame": {
+    "material": "carbon",
+    "style": "diamond",
+    "sizes_available": ["47", "50", "52", "54", "56", "58", "60", "62"],
+    "rider_height_range": {
+      "min_inches": 60,
+      "max_inches": 78,
+      "min_cm": 152,
+      "max_cm": 198
+    },
+    "max_rider_weight_lbs": 275,
+    "max_total_weight_lbs": 300
+  },
+  "weight": {
+    "bike_lbs": 26.7,
+    "bike_kg": 12.1,
+    "battery_lbs": 4.4
+  },
+  "dimensions": {
+    "wheelbase_inches": 40.2
+  },
+  "wheels": {
+    "size_inches": 28,
+    "size_iso": "622",
+    "rim_material": "carbon",
+    "spokes": 24
+  },
+  "tires": {
+    "brand": "Bontrager",
+    "model": "R3 Hard-Case Lite",
+    "width_inches": 1.38,
+    "size_designation": "700x35c",
+    "type": "slick",
+    "puncture_protection": true,
+    "tubeless_ready": true
+  },
+  "brakes": {
+    "type": "hydraulic_disc",
+    "brand": "Shimano",
+    "model": "Ultegra",
+    "rotor_size_front_mm": 160,
+    "rotor_size_rear_mm": 160,
+    "motor_cutoff": true
+  },
+  "drivetrain": {
+    "type": "derailleur",
+    "brand": "Shimano",
+    "model": "Ultegra Di2",
+    "speeds": 12,
+    "front_chainring": "48T",
+    "rear_cassette": "11-34T",
+    "belt_drive": false
+  },
+  "suspension": {
+    "front": {
+      "equipped": true,
+      "type": "none",
+      "brand": "Trek",
+      "model": "IsoSpeed Front",
+      "travel_mm": null
+    },
+    "rear": {
+      "equipped": true,
+      "type": "none",
+      "brand": "Trek",
+      "model": "IsoSpeed Rear"
+    },
+    "seatpost": {
+      "suspension": false,
+      "dropper": false
+    }
+  },
+  "display": {
+    "equipped": true,
+    "brand": "TQ",
+    "model": "Integrated LED",
+    "type": "led",
+    "color": false,
+    "removable": false,
+    "metrics_displayed": [
+      "speed",
+      "battery_level",
+      "assist_level"
+    ]
+  },
+  "connectivity": {
+    "bluetooth": true,
+    "ant_plus": true,
+    "wifi": false,
+    "usb_charging": false,
+    "app_name": "Trek Central",
+    "app_features": [
+      "ride_tracking",
+      "motor_tuning",
+      "diagnostics",
+      "firmware_updates"
+    ],
+    "over_the_air_updates": true
+  },
+  "lights": {
+    "front": {
+      "included": false,
+      "integrated": false
+    },
+    "rear": {
+      "included": false,
+      "integrated": false
+    }
+  },
+  "cargo": {
+    "rear_rack_included": false,
+    "front_rack_included": false,
+    "fenders_included": false
+  },
+  "accessories_included": [],
+  "colors_available": [
+    {
+      "name": "Matte Deep Dark Blue",
+      "hex_code": "#1a2744"
+    },
+    {
+      "name": "Gloss Viper Red",
+      "hex_code": "#b91c1c"
+    }
+  ],
+  "warranty": {
+    "frame_years": 99,
+    "motor_years": 2,
+    "battery_years": 2,
+    "components_years": 2,
+    "notes": "Lifetime warranty on frame for original owner"
+  },
+  "ratings": {
+    "overall_score": 4.8,
+    "total_reviews": 45,
+    "review_sources": [
+      {
+        "source": "BikeRadar",
+        "score": 4.5,
+        "count": 1,
+        "url": "https://www.bikeradar.com/reviews/bikes/electric-bikes/trek-domane-plus-slr-review/"
+      },
+      {
+        "source": "Cycling Weekly",
+        "score": 5.0,
+        "count": 1,
+        "url": "https://www.cyclingweekly.com/reviews/trek-domane-plus-slr"
+      }
+    ],
+    "category_scores": {
+      "value": 3.5,
+      "performance": 5.0,
+      "comfort": 4.9,
+      "build_quality": 5.0,
+      "range": 4.2,
+      "ease_of_use": 4.5
+    },
+    "pros": [
+      "Incredibly lightweight for an e-bike",
+      "Natural ride feel - motor assist is seamless",
+      "Premium Shimano Ultegra Di2 components",
+      "IsoSpeed decoupler for superior comfort",
+      "Clean integrated design hides electronics"
+    ],
+    "cons": [
+      "Very expensive",
+      "Smaller battery limits range",
+      "No throttle option",
+      "Dealer assembly required"
+    ]
+  },
+  "availability": {
+    "status": "in_stock",
+    "direct_purchase_url": "https://www.trekbikes.com/us/en_US/bikes/road-bikes/performance-road-bikes/domane/domane-slr/domane-plus-slr-7/p/35017/",
+    "retailers": [
+      {
+        "name": "Trek Bicycle",
+        "url": "https://www.trekbikes.com/us/en_US/bikes/road-bikes/performance-road-bikes/domane/domane-slr/domane-plus-slr-7/p/35017/",
+        "price": 12499,
+        "in_stock": true
+      }
+    ],
+    "regions": ["US", "CA", "EU", "UK", "AU"],
+    "ship_to_home": false,
+    "dealer_only": true
+  },
+  "media": {
+    "images": [
+      {
+        "url": "https://media.trekbikes.com/image/upload/f_auto,fl_progressive:semi,q_auto,w_1920,h_1440,c_pad/DomaneePlusSLR7-24-35017-A-Primary",
+        "alt": "Trek Domane+ SLR 7 - Side View",
+        "type": "side"
+      }
+    ],
+    "manual_pdf_url": "https://www.trekbikes.com/us/en_US/support/manuals/"
+  },
+  "metadata": {
+    "created_at": "2025-01-27T00:00:00Z",
+    "updated_at": "2025-01-27T00:00:00Z",
+    "data_sources": [
+      {
+        "name": "Trek Bikes Official",
+        "url": "https://www.trekbikes.com/us/en_US/bikes/road-bikes/performance-road-bikes/domane/domane-slr/domane-plus-slr-7/p/35017/",
+        "last_verified": "2025-01-27"
+      }
+    ],
+    "completeness_score": 88,
+    "verified": true
+  }
+}

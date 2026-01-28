@@ -1,0 +1,81 @@
+{
+  "product_id": "ride1up-cafe-cruiser-2024",
+  "brand": {
+    "name": "Ride1Up",
+    "slug": "ride1up"
+  },
+  "model": "Cafe Cruiser",
+  "year": 2024,
+  "category": "cruiser",
+  "pricing": {
+    "msrp": 1595,
+    "msrp_currency": "USD",
+    "price_tier": "mid_range"
+  },
+  "classification": {
+    "us_class": 2
+  },
+  "motor": {
+    "type": "rear_hub",
+    "brand": "Geared Hub",
+    "nominal_watts": 750,
+    "peak_watts": null,
+    "torque_nm": null
+  },
+  "throttle": {
+    "equipped": true
+  },
+  "battery": {
+    "capacity_wh": 720,
+    "voltage": 48,
+    "removable": false
+  },
+  "range": {
+    "claimed_min_miles": null,
+    "claimed_max_miles": 55
+  },
+  "speed": {
+    "top_assisted_mph": 28
+  },
+  "frame": {
+    "material": "aluminum",
+    "style": null,
+    "max_rider_weight_lbs": null
+  },
+  "weight": {
+    "bike_lbs": 65
+  },
+  "wheels": {
+    "size_inches": 26
+  },
+  "brakes": {
+    "type": "hydraulic_disc"
+  },
+  "drivetrain": {
+    "speeds": 7
+  },
+  "display": {
+    "equipped": true
+  },
+  "media": {
+    "images": []
+  },
+  "availability": {
+    "status": "in_stock",
+    "direct_purchase_url": "https://ride1up.com/product/cafe-cruiser/",
+    "regions": [
+      "US"
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-01-27T17:42:26.701Z",
+    "updated_at": "2026-01-27T17:42:26.701Z",
+    "data_sources": [
+      {
+        "name": "manual",
+        "last_verified": "2026-01-27"
+      }
+    ],
+    "completeness_score": 83
+  }
+}

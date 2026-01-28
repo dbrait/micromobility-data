@@ -1,0 +1,144 @@
+{
+  "city_id": "us-or-portland",
+  "name": "Portland",
+  "country_code": "US",
+  "country": "United States",
+  "state_province": "Oregon",
+  "population": 652573,
+  "coordinates": {
+    "lat": 45.5152,
+    "lng": -122.6784
+  },
+  "overall_score": 78,
+  "grade": "B",
+  "data_completeness": 75,
+  "confidence": "medium",
+  "category_scores": {
+    "infrastructure": {
+      "score": 82,
+      "completeness": 100,
+      "factors": {
+        "bike_lane_km": 580,
+        "bike_lane_km_per_capita": 8.9,
+        "protected_lanes_pct": 35,
+        "bike_parking_spots": 22000,
+        "bike_parking_per_capita": 337,
+        "charging_stations": 8,
+        "bike_share_stations": 180,
+        "network_connectivity": 78
+      }
+    },
+    "safety": {
+      "score": 65,
+      "completeness": 75,
+      "factors": {
+        "cyclist_fatalities_per_100k": 1.4,
+        "cyclist_injuries_per_100k": 150,
+        "traffic_calming_score": 68,
+        "speed_limit_avg": 40,
+        "perceived_safety_score": 65
+      }
+    },
+    "regulatory": {
+      "score": 85,
+      "completeness": 90,
+      "jurisdiction_id": "us-or",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 32,
+        "max_power_watts": 1000,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "regulatory_clarity_score": 85
+      }
+    },
+    "geography": {
+      "score": 78,
+      "completeness": 80,
+      "factors": {
+        "avg_elevation_change_m": 120,
+        "hilliness_score": 45,
+        "city_area_km2": 376,
+        "avg_commute_distance_km": 9,
+        "density_per_km2": 1735,
+        "compactness_score": 65
+      }
+    },
+    "weather": {
+      "score": 62,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 220,
+        "avg_annual_precipitation_mm": 914,
+        "rainy_days_per_year": 155,
+        "avg_temp_summer_c": 20,
+        "avg_temp_winter_c": 5,
+        "snow_days_per_year": 5,
+        "extreme_heat_days": 8,
+        "extreme_cold_days": 3,
+        "avg_wind_speed_kmh": 11
+      }
+    },
+    "culture": {
+      "score": 85,
+      "completeness": 80,
+      "factors": {
+        "bike_mode_share_pct": 7.2,
+        "bike_shops_per_100k": 18,
+        "ebike_dealers_per_100k": 10,
+        "advocacy_groups": 12,
+        "public_perception_score": 85
+      }
+    },
+    "cost_practicality": {
+      "score": 70,
+      "completeness": 70,
+      "factors": {
+        "monthly_parking_cost_usd": 220,
+        "gas_price_per_liter_usd": 1.30,
+        "bike_theft_rate_per_100k": 1400,
+        "secure_storage_availability": 60,
+        "ebike_purchase_incentives": true,
+        "incentive_amount_usd": 1500
+      }
+    }
+  },
+  "highlights": [
+    "Strong infrastructure (82/100)",
+    "High bike mode share for US (7.2%)",
+    "Excellent e-bike incentive program ($1500)",
+    "Strong bike culture and advocacy"
+  ],
+  "challenges": [
+    "Rainy climate limits rideable days",
+    "Safety could improve",
+    "Moderate bike theft rate",
+    "Lower density urban form"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Portland Bureau of Transportation",
+        "url": "https://www.portland.gov/transportation",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

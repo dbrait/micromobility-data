@@ -1,0 +1,146 @@
+{
+  "city_id": "dk-copenhagen",
+  "name": "Copenhagen",
+  "country_code": "DK",
+  "country": "Denmark",
+  "state_province": "Capital Region",
+  "population": 644431,
+  "coordinates": {
+    "lat": 55.6761,
+    "lng": 12.5683
+  },
+  "overall_score": 93,
+  "grade": "A+",
+  "data_completeness": 80,
+  "confidence": "high",
+  "category_scores": {
+    "infrastructure": {
+      "score": 96,
+      "completeness": 100,
+      "factors": {
+        "bike_lane_km": 454,
+        "bike_lane_km_per_capita": 7.0,
+        "protected_lanes_pct": 90,
+        "bike_parking_spots": 85000,
+        "bike_parking_per_capita": 1319,
+        "charging_stations": 35,
+        "bike_share_stations": 250,
+        "network_connectivity": 95
+      }
+    },
+    "safety": {
+      "score": 92,
+      "completeness": 80,
+      "factors": {
+        "cyclist_fatalities_per_100k": 0.5,
+        "cyclist_injuries_per_100k": 65,
+        "traffic_calming_score": 95,
+        "speed_limit_avg": 30,
+        "perceived_safety_score": 95
+      }
+    },
+    "regulatory": {
+      "score": 90,
+      "completeness": 85,
+      "jurisdiction_id": "eu",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 25,
+        "max_power_watts": 250,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "regulatory_clarity_score": 90
+      }
+    },
+    "geography": {
+      "score": 88,
+      "completeness": 75,
+      "factors": {
+        "avg_elevation_change_m": 15,
+        "hilliness_score": 10,
+        "city_area_km2": 88,
+        "avg_commute_distance_km": 6.5,
+        "density_per_km2": 7323,
+        "compactness_score": 92
+      }
+    },
+    "weather": {
+      "score": 68,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 235,
+        "avg_annual_precipitation_mm": 600,
+        "rainy_days_per_year": 120,
+        "avg_temp_summer_c": 17,
+        "avg_temp_winter_c": 1,
+        "snow_days_per_year": 20,
+        "extreme_heat_days": 1,
+        "extreme_cold_days": 15,
+        "avg_wind_speed_kmh": 20
+      }
+    },
+    "culture": {
+      "score": 98,
+      "completeness": 90,
+      "factors": {
+        "bike_mode_share_pct": 49,
+        "ebike_mode_share_pct": 12,
+        "bike_shops_per_100k": 28,
+        "ebike_dealers_per_100k": 15,
+        "cycling_events_per_year": 35,
+        "advocacy_groups": 12,
+        "public_perception_score": 99
+      }
+    },
+    "cost_practicality": {
+      "score": 88,
+      "completeness": 75,
+      "factors": {
+        "monthly_parking_cost_usd": 380,
+        "gas_price_per_liter_usd": 2.05,
+        "public_transit_monthly_usd": 85,
+        "bike_theft_rate_per_100k": 1200,
+        "secure_storage_availability": 80,
+        "ebike_purchase_incentives": false
+      }
+    }
+  },
+  "highlights": [
+    "Highest bike mode share globally (49%)",
+    "Outstanding safety record",
+    "Excellent protected bike lane network",
+    "Very compact, bikeable city",
+    "Strong cycling culture and advocacy"
+  ],
+  "challenges": [
+    "Higher bike theft rate",
+    "Cold winters limit year-round riding",
+    "Windy conditions common"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "City of Copenhagen",
+        "url": "https://www.kk.dk/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

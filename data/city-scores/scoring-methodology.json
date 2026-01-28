@@ -1,0 +1,544 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "City E-Bike Score Methodology",
+  "description": "Scoring weights, factor definitions, and calculation rules",
+  "version": "1.0.0",
+  "categories": {
+    "infrastructure": {
+      "name": "Infrastructure",
+      "description": "Bike lanes, paths, parking, charging stations",
+      "weight": 0.25,
+      "factors": {
+        "bike_lane_km_per_capita": {
+          "name": "Bike Lane Coverage",
+          "description": "Kilometers of bike lanes per 10,000 residents",
+          "weight": 0.25,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 0.5, "score": 20 },
+              { "min": 0.5, "max": 1.0, "score": 40 },
+              { "min": 1.0, "max": 2.0, "score": 60 },
+              { "min": 2.0, "max": 4.0, "score": 80 },
+              { "min": 4.0, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "protected_lanes_pct": {
+          "name": "Protected Lane Percentage",
+          "description": "Percentage of lanes that are protected/separated",
+          "weight": 0.25,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        },
+        "bike_parking_per_capita": {
+          "name": "Bike Parking Availability",
+          "description": "Bike parking spots per 10,000 residents",
+          "weight": 0.15,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 10, "score": 20 },
+              { "min": 10, "max": 25, "score": 40 },
+              { "min": 25, "max": 50, "score": 60 },
+              { "min": 50, "max": 100, "score": 80 },
+              { "min": 100, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "charging_stations": {
+          "name": "E-Bike Charging",
+          "description": "Number of public e-bike charging stations",
+          "weight": 0.10,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 5, "score": 20 },
+              { "min": 5, "max": 20, "score": 40 },
+              { "min": 20, "max": 50, "score": 60 },
+              { "min": 50, "max": 100, "score": 80 },
+              { "min": 100, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "bike_share_stations": {
+          "name": "Bike Share Network",
+          "description": "Number of bike share stations",
+          "weight": 0.10,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 20, "score": 20 },
+              { "min": 20, "max": 100, "score": 40 },
+              { "min": 100, "max": 300, "score": 60 },
+              { "min": 300, "max": 500, "score": 80 },
+              { "min": 500, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "network_connectivity": {
+          "name": "Network Connectivity",
+          "description": "How well connected the bike network is",
+          "weight": 0.15,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        }
+      }
+    },
+    "safety": {
+      "name": "Safety",
+      "description": "Accident rates, traffic calming, perceived safety",
+      "weight": 0.20,
+      "factors": {
+        "cyclist_fatalities_per_100k": {
+          "name": "Cyclist Fatality Rate",
+          "description": "Annual cyclist fatalities per 100,000 residents",
+          "weight": 0.30,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 0.5, "score": 100 },
+              { "min": 0.5, "max": 1.0, "score": 80 },
+              { "min": 1.0, "max": 2.0, "score": 60 },
+              { "min": 2.0, "max": 4.0, "score": 40 },
+              { "min": 4.0, "max": null, "score": 20 }
+            ]
+          }
+        },
+        "cyclist_injuries_per_100k": {
+          "name": "Cyclist Injury Rate",
+          "description": "Annual cyclist injuries per 100,000 residents",
+          "weight": 0.20,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 50, "score": 100 },
+              { "min": 50, "max": 100, "score": 80 },
+              { "min": 100, "max": 200, "score": 60 },
+              { "min": 200, "max": 400, "score": 40 },
+              { "min": 400, "max": null, "score": 20 }
+            ]
+          }
+        },
+        "traffic_calming_score": {
+          "name": "Traffic Calming",
+          "description": "Prevalence of traffic calming measures",
+          "weight": 0.20,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        },
+        "speed_limit_avg": {
+          "name": "Average Speed Limit",
+          "description": "Average urban speed limit in km/h (lower is safer)",
+          "weight": 0.15,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 30, "score": 100 },
+              { "min": 30, "max": 40, "score": 80 },
+              { "min": 40, "max": 50, "score": 60 },
+              { "min": 50, "max": 60, "score": 40 },
+              { "min": 60, "max": null, "score": 20 }
+            ]
+          }
+        },
+        "perceived_safety_score": {
+          "name": "Perceived Safety",
+          "description": "Survey-based perceived safety",
+          "weight": 0.15,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        }
+      }
+    },
+    "regulatory": {
+      "name": "Regulatory Environment",
+      "description": "E-bike legal status, where allowed, restrictions",
+      "weight": 0.15,
+      "factors": {
+        "ebike_legal_status": {
+          "name": "E-Bike Legal Status",
+          "description": "Overall legal status of e-bikes",
+          "weight": 0.30,
+          "scoring": {
+            "type": "enum",
+            "values": {
+              "fully_legal": 100,
+              "restricted": 70,
+              "limited": 50,
+              "unclear": 30,
+              "banned": 0
+            }
+          }
+        },
+        "bike_lane_access": {
+          "name": "Bike Lane Access",
+          "description": "E-bikes allowed in bike lanes",
+          "weight": 0.20,
+          "scoring": {
+            "type": "boolean",
+            "true_score": 100,
+            "false_score": 0
+          }
+        },
+        "path_access": {
+          "name": "Multi-Use Path Access",
+          "description": "E-bikes allowed on paths",
+          "weight": 0.15,
+          "scoring": {
+            "type": "boolean",
+            "true_score": 100,
+            "false_score": 30
+          }
+        },
+        "license_required": {
+          "name": "No License Required",
+          "description": "License not required (easier adoption)",
+          "weight": 0.15,
+          "scoring": {
+            "type": "boolean",
+            "true_score": 0,
+            "false_score": 100
+          }
+        },
+        "regulatory_clarity_score": {
+          "name": "Regulatory Clarity",
+          "description": "How clear and consistent regulations are",
+          "weight": 0.20,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        }
+      }
+    },
+    "geography": {
+      "name": "Geography & Terrain",
+      "description": "Hilliness, city layout, distances (e-bikes excel on hills)",
+      "weight": 0.10,
+      "factors": {
+        "hilliness_score": {
+          "name": "Hilliness Advantage",
+          "description": "How hilly the city is - e-bikes shine here",
+          "weight": 0.30,
+          "scoring": {
+            "type": "custom",
+            "note": "Moderate hills (40-60) score highest as e-bikes provide advantage without being extreme",
+            "ranges": [
+              { "min": 0, "max": 20, "score": 60 },
+              { "min": 20, "max": 40, "score": 80 },
+              { "min": 40, "max": 60, "score": 100 },
+              { "min": 60, "max": 80, "score": 80 },
+              { "min": 80, "max": 100, "score": 60 }
+            ]
+          }
+        },
+        "compactness_score": {
+          "name": "City Compactness",
+          "description": "How compact/bikeable the city layout is",
+          "weight": 0.30,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        },
+        "avg_commute_distance_km": {
+          "name": "Commute Distance",
+          "description": "Average commute distance (e-bikes good for 5-15km)",
+          "weight": 0.25,
+          "scoring": {
+            "type": "custom",
+            "note": "5-15km is ideal e-bike commute range",
+            "ranges": [
+              { "min": 0, "max": 3, "score": 70 },
+              { "min": 3, "max": 5, "score": 90 },
+              { "min": 5, "max": 15, "score": 100 },
+              { "min": 15, "max": 25, "score": 70 },
+              { "min": 25, "max": null, "score": 40 }
+            ]
+          }
+        },
+        "density_per_km2": {
+          "name": "Population Density",
+          "description": "Higher density = more bikeable",
+          "weight": 0.15,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 1000, "score": 30 },
+              { "min": 1000, "max": 3000, "score": 50 },
+              { "min": 3000, "max": 6000, "score": 70 },
+              { "min": 6000, "max": 10000, "score": 90 },
+              { "min": 10000, "max": null, "score": 100 }
+            ]
+          }
+        }
+      }
+    },
+    "weather": {
+      "name": "Weather & Climate",
+      "description": "Rideable days per year, precipitation, temperature",
+      "weight": 0.10,
+      "factors": {
+        "rideable_days_per_year": {
+          "name": "Rideable Days",
+          "description": "Number of days suitable for biking",
+          "weight": 0.40,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 100, "score": 20 },
+              { "min": 100, "max": 150, "score": 40 },
+              { "min": 150, "max": 200, "score": 60 },
+              { "min": 200, "max": 270, "score": 80 },
+              { "min": 270, "max": 365, "score": 100 }
+            ]
+          }
+        },
+        "rainy_days_per_year": {
+          "name": "Rainy Days",
+          "description": "Fewer rainy days is better",
+          "weight": 0.20,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 50, "score": 100 },
+              { "min": 50, "max": 100, "score": 80 },
+              { "min": 100, "max": 150, "score": 60 },
+              { "min": 150, "max": 200, "score": 40 },
+              { "min": 200, "max": null, "score": 20 }
+            ]
+          }
+        },
+        "extreme_heat_days": {
+          "name": "Extreme Heat Days",
+          "description": "Days above 35°C (95°F)",
+          "weight": 0.15,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 5, "score": 100 },
+              { "min": 5, "max": 15, "score": 80 },
+              { "min": 15, "max": 30, "score": 60 },
+              { "min": 30, "max": 60, "score": 40 },
+              { "min": 60, "max": null, "score": 20 }
+            ]
+          }
+        },
+        "extreme_cold_days": {
+          "name": "Extreme Cold Days",
+          "description": "Days below -10°C (14°F)",
+          "weight": 0.15,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 5, "score": 100 },
+              { "min": 5, "max": 20, "score": 80 },
+              { "min": 20, "max": 50, "score": 60 },
+              { "min": 50, "max": 90, "score": 40 },
+              { "min": 90, "max": null, "score": 20 }
+            ]
+          }
+        },
+        "avg_wind_speed_kmh": {
+          "name": "Wind Conditions",
+          "description": "Lower wind is better",
+          "weight": 0.10,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 10, "score": 100 },
+              { "min": 10, "max": 15, "score": 80 },
+              { "min": 15, "max": 20, "score": 60 },
+              { "min": 20, "max": 25, "score": 40 },
+              { "min": 25, "max": null, "score": 20 }
+            ]
+          }
+        }
+      }
+    },
+    "culture": {
+      "name": "Bike Culture & Adoption",
+      "description": "Mode share, bike shops, community",
+      "weight": 0.10,
+      "factors": {
+        "bike_mode_share_pct": {
+          "name": "Bike Mode Share",
+          "description": "Percentage of trips made by bike",
+          "weight": 0.35,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 1, "score": 20 },
+              { "min": 1, "max": 5, "score": 40 },
+              { "min": 5, "max": 10, "score": 60 },
+              { "min": 10, "max": 20, "score": 80 },
+              { "min": 20, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "bike_shops_per_100k": {
+          "name": "Bike Shop Density",
+          "description": "Bike shops per 100,000 residents",
+          "weight": 0.25,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 2, "score": 20 },
+              { "min": 2, "max": 5, "score": 40 },
+              { "min": 5, "max": 10, "score": 60 },
+              { "min": 10, "max": 20, "score": 80 },
+              { "min": 20, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "advocacy_groups": {
+          "name": "Cycling Advocacy",
+          "description": "Active cycling advocacy groups",
+          "weight": 0.15,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 1, "score": 20 },
+              { "min": 1, "max": 3, "score": 40 },
+              { "min": 3, "max": 5, "score": 60 },
+              { "min": 5, "max": 10, "score": 80 },
+              { "min": 10, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "public_perception_score": {
+          "name": "Public Perception",
+          "description": "Public attitude toward cycling",
+          "weight": 0.25,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        }
+      }
+    },
+    "cost_practicality": {
+      "name": "Cost & Practicality",
+      "description": "Parking costs, gas prices, theft rates, storage",
+      "weight": 0.10,
+      "factors": {
+        "monthly_parking_cost_usd": {
+          "name": "Car Parking Cost",
+          "description": "Higher parking = more incentive for e-bike",
+          "weight": 0.20,
+          "scoring": {
+            "type": "range",
+            "note": "Higher car costs make e-bikes more attractive",
+            "ranges": [
+              { "min": 0, "max": 50, "score": 20 },
+              { "min": 50, "max": 150, "score": 40 },
+              { "min": 150, "max": 250, "score": 60 },
+              { "min": 250, "max": 400, "score": 80 },
+              { "min": 400, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "gas_price_per_liter_usd": {
+          "name": "Fuel Price",
+          "description": "Higher fuel = more incentive for e-bike",
+          "weight": 0.15,
+          "scoring": {
+            "type": "range",
+            "ranges": [
+              { "min": 0, "max": 0.8, "score": 20 },
+              { "min": 0.8, "max": 1.2, "score": 40 },
+              { "min": 1.2, "max": 1.6, "score": 60 },
+              { "min": 1.6, "max": 2.0, "score": 80 },
+              { "min": 2.0, "max": null, "score": 100 }
+            ]
+          }
+        },
+        "bike_theft_rate_per_100k": {
+          "name": "Bike Theft Rate",
+          "description": "Lower theft = safer to own e-bike",
+          "weight": 0.25,
+          "scoring": {
+            "type": "inverse_range",
+            "ranges": [
+              { "min": 0, "max": 200, "score": 100 },
+              { "min": 200, "max": 500, "score": 80 },
+              { "min": 500, "max": 1000, "score": 60 },
+              { "min": 1000, "max": 2000, "score": 40 },
+              { "min": 2000, "max": null, "score": 20 }
+            ]
+          }
+        },
+        "secure_storage_availability": {
+          "name": "Secure Storage",
+          "description": "Availability of secure bike storage",
+          "weight": 0.20,
+          "scoring": {
+            "type": "linear",
+            "min_value": 0,
+            "max_value": 100,
+            "min_score": 0,
+            "max_score": 100
+          }
+        },
+        "ebike_purchase_incentives": {
+          "name": "Purchase Incentives",
+          "description": "Whether purchase incentives exist",
+          "weight": 0.20,
+          "scoring": {
+            "type": "boolean",
+            "true_score": 100,
+            "false_score": 30
+          }
+        }
+      }
+    }
+  },
+  "grades": {
+    "A+": { "min": 90, "max": 100, "description": "Exceptional" },
+    "A": { "min": 80, "max": 89, "description": "Excellent" },
+    "B": { "min": 70, "max": 79, "description": "Good" },
+    "C+": { "min": 60, "max": 69, "description": "Above Average" },
+    "C": { "min": 50, "max": 59, "description": "Average" },
+    "D": { "min": 40, "max": 49, "description": "Below Average" },
+    "F": { "min": 0, "max": 39, "description": "Poor" }
+  },
+  "confidence_levels": {
+    "high": { "min_completeness": 80, "description": "Reliable score based on comprehensive data" },
+    "medium": { "min_completeness": 50, "description": "Moderate confidence, some data gaps" },
+    "low": { "min_completeness": 0, "description": "Limited data, score may change significantly" }
+  },
+  "highlight_thresholds": {
+    "strength": 80,
+    "weakness": 40
+  }
+}

@@ -1,0 +1,1154 @@
+{
+  "category": "commuter",
+  "count": 164,
+  "products": [
+    {
+      "product_id": "rad-power-bikes-radwagon-5-family-kit-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon 5 Family Kit",
+      "year": 2026,
+      "msrp": 357
+    },
+    {
+      "product_id": "rad-power-bikes-rad-starter-kit-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Rad Starter Kit",
+      "year": 2026,
+      "msrp": 210
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-range-extender-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner Range Extender",
+      "year": 2026,
+      "msrp": 249
+    },
+    {
+      "product_id": "rad-power-bikes-headlight-radkick-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Headlight - RadKick",
+      "year": 2026,
+      "msrp": 30
+    },
+    {
+      "product_id": "rad-power-bikes-safe-shield-radkick-battery-10-ah-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Safe Shield™ RadKick Battery (10 Ah)",
+      "year": 2026,
+      "msrp": 349
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-caboose-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner Caboose",
+      "year": 2026,
+      "msrp": 199
+    },
+    {
+      "product_id": "rad-power-bikes-radtrike-replacement-tire-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadTrike Replacement Tire",
+      "year": 2026,
+      "msrp": 39
+    },
+    {
+      "product_id": "rad-power-bikes-headlight-radexpand-5-plus-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Headlight - RadExpand 5 Plus",
+      "year": 2026,
+      "msrp": 40
+    },
+    {
+      "product_id": "rad-power-bikes-headlight-radwagon-5-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Headlight - RadWagon 5",
+      "year": 2026,
+      "msrp": 50
+    },
+    {
+      "product_id": "rad-power-bikes-brake-rotor-radexpand-5-plus-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Brake Rotor - RadExpand 5 Plus",
+      "year": 2026,
+      "msrp": 30
+    },
+    {
+      "product_id": "rad-power-bikes-taillight-radexpand-5-plus-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Taillight - RadExpand 5 Plus",
+      "year": 2026,
+      "msrp": 35
+    },
+    {
+      "product_id": "rad-power-bikes-taillight-radwagon-5-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Taillight - RadWagon 5",
+      "year": 2026,
+      "msrp": 35
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-5-tire-20-x-33-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon 5 Tire - 20\" x 3.3\"",
+      "year": 2026,
+      "msrp": 55
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-5-running-boards-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon 5 Running Boards",
+      "year": 2026,
+      "msrp": 119
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-deckpad-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon Deckpad",
+      "year": 2026,
+      "msrp": 89
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-3-plus-center-kickstand-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner 3 Plus Center Kickstand",
+      "year": 2026,
+      "msrp": 69
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-4-replacement-tire-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon 4 Replacement Tire",
+      "year": 2026,
+      "msrp": 44.95
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-3radrunner-max-passenger-package-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner 3/RadRunner Max Passenger Package",
+      "year": 2026,
+      "msrp": 139
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-3radrunner-max-console-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner 3/RadRunner Max Console",
+      "year": 2026,
+      "msrp": 129
+    },
+    {
+      "product_id": "rad-power-bikes-taillight-radrover-6-plusradrunner-3-plus-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Taillight - RadRover 6 Plus/RadRunner 3 Plus",
+      "year": 2026,
+      "msrp": 25
+    },
+    {
+      "product_id": "rad-power-bikes-taillight-radrunner-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Taillight - RadRunner",
+      "year": 2026,
+      "msrp": 25
+    },
+    {
+      "product_id": "rad-power-bikes-taillight-radexpand-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Taillight - RadExpand",
+      "year": 2026,
+      "msrp": 25
+    },
+    {
+      "product_id": "rad-power-bikes-headlight-radrunner-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Headlight - RadRunner",
+      "year": 2026,
+      "msrp": 40
+    },
+    {
+      "product_id": "rad-power-bikes-headlight-radmission-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Headlight - RadMission",
+      "year": 2026,
+      "msrp": 40
+    },
+    {
+      "product_id": "rad-power-bikes-headlight-radexpand-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Headlight - RadExpand",
+      "year": 2026,
+      "msrp": 40
+    },
+    {
+      "product_id": "rad-power-bikes-radexpand-replacement-tire-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadExpand Replacement Tire",
+      "year": 2026,
+      "msrp": 50
+    },
+    {
+      "product_id": "rad-power-bikes-radmission-replacement-seat-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadMission Replacement Seat",
+      "year": 2026,
+      "msrp": 40
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-1-comfort-saddle-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner 1 Comfort Saddle",
+      "year": 2026,
+      "msrp": 15
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-passenger-package-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner Passenger Package",
+      "year": 2026,
+      "msrp": 109
+    },
+    {
+      "product_id": "rad-power-bikes-rad-local-bike-shop-partner-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Rad Local Bike Shop Partner",
+      "year": 2026,
+      "msrp": 199
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-passenger-bars-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner Passenger Bars",
+      "year": 2026,
+      "msrp": 79
+    },
+    {
+      "product_id": "rad-power-bikes-radmission-full-fenders-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadMission Full Fenders",
+      "year": 2026,
+      "msrp": 29
+    },
+    {
+      "product_id": "rad-power-bikes-radrover-rear-rack-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRover Rear Rack",
+      "year": 2026,
+      "msrp": 99
+    },
+    {
+      "product_id": "rad-power-bikes-lcd-display-upgrade-2026",
+      "brand": "Rad Power Bikes",
+      "model": "LCD Display Upgrade",
+      "year": 2026,
+      "msrp": 99
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-handlebar-grips-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner Handlebar Grips",
+      "year": 2026,
+      "msrp": 25
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-4-passenger-pegs-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon 4 Passenger Pegs",
+      "year": 2026,
+      "msrp": 10
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-caboose-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon Caboose",
+      "year": 2026,
+      "msrp": 199
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-4-running-boards-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon 4 Running Boards",
+      "year": 2026,
+      "msrp": 79
+    },
+    {
+      "product_id": "rad-power-bikes-radwagon-deckhand-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadWagon Deckhand",
+      "year": 2026,
+      "msrp": 24
+    },
+    {
+      "product_id": "rad-power-bikes-kenda-k-rad-tire-20-x-33-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Kenda K-Rad Tire - 20\" x 3.3\"",
+      "year": 2026,
+      "msrp": 55
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-full-fenders-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner Full Fenders",
+      "year": 2026,
+      "msrp": 15
+    },
+    {
+      "product_id": "rad-power-bikes-radrunner-2-console-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadRunner 2 Console",
+      "year": 2026,
+      "msrp": 30
+    },
+    {
+      "product_id": "rad-power-bikes-radmini-full-fenders-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadMini Full Fenders",
+      "year": 2026,
+      "msrp": 62
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-sandstorm-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-346-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Sandstorm Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($346 Value)",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-750-high-step-free-rear-rack-fenders-elite-headlight-suspension-seat-post-336-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress 750 High-Step + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($336 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-750-step-thru-free-rear-rack-fenders-elite-headlight-suspension-seat-post-336-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress 750 Step-Thru + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($336 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-raindrop-blue-free-levelup-rack-phone-mount-suspension-seat-post-elite-headlight-bike-lock-365-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Raindrop Blue + FREE LevelUp Rack, Phone Mount, Suspension Seat Post, Elite Headlight, Bike Lock ($365 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-sandstorm-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-bike-lock-mirrors-449-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Sandstorm Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post, Bike Lock, Mirrors ($449 Value)",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-stratus-white-free-levelup-rack-suspension-seat-post-elite-headlight-bike-lock-phone-mount-365-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Stratus White + FREE LevelUp Rack, Suspension Seat Post, Elite Headlight, Bike Lock, Phone Mount ($365 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-upgrade-to-a-xp-lite2-long-range-2026",
+      "brand": "Lectric eBikes",
+      "model": "Upgrade to a XP Lite2 Long-Range",
+      "year": 2026,
+      "msrp": 100
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-free-rear-rack-fenders-elite-headlight-suspension-seat-post-bike-lock-phone-mount-434-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post, Bike Lock, Phone Mount ($434 Value)",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-high-step-free-rear-rack-fenders-elite-headlight-suspension-seat-post-bike-lock-phone-mount-434-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 High-Step + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post, Bike Lock, Phone Mount ($434 Value)",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-bike-lock-phone-mount-fast-charger-583-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post, Bike Lock, Phone Mount, Fast Charger ($583 Value)",
+      "year": 2026,
+      "msrp": 1699
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-tempest-grey-free-levelup-rack-suspension-seat-post-elite-headlight-phone-mount-bike-lock-fast-charger-514-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Tempest Grey + FREE LevelUp Rack, Suspension Seat Post, Elite Headlight, Phone Mount, Bike Lock, Fast Charger ($514 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-750-high-step-free-rear-rack-fenders-elite-headlight-suspension-seat-post-bike-lock-mirrors-439-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress 750 High-Step + FREE Rear Rack, Fenders, Elite Headlight Suspension Seat Post, Bike Lock, Mirrors ($439 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-fenders-set-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Fenders (Set)",
+      "year": 2026,
+      "msrp": 59
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-rear-rack-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Rear Rack",
+      "year": 2026,
+      "msrp": 89
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-lavender-haze-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-346-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Lavender Haze Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($346 Value)",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-stratus-white-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Stratus White - Special Offer",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-glacier-blue-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Glacier Blue - Special Offer",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-phoenix-red-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Phoenix Red - Special Offer",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-dusk-blue-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Dusk Blue - Special Offer",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-lavender-haze-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Lavender Haze - Special Offer",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-tempest-grey-free-levelup-rack-suspension-seat-post-elite-headlight-bike-lock-phone-mount-365-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Tempest Grey + FREE LevelUp Rack, Suspension Seat Post, Elite Headlight, Bike Lock, Phone Mount ($365 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-tempest-grey-free-levelup-rack-suspension-seat-post-elite-headlight-bike-lock-phone-mount-365-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Tempest Grey + FREE LevelUp Rack, Suspension Seat Post, Elite Headlight, Bike Lock, Phone Mount ($365 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-lectric-blue-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-346-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Lectric Blue Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($346 Value)",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-glacier-blue-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Glacier Blue - Special Offer",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-stratus-white-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Stratus White - Special Offer",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-tempest-grey-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Tempest Grey - Special Offer",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-glacier-blue-free-support-seat-elite-headlight-suspension-seat-post-257-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Glacier Blue + FREE Support Seat, Elite Headlight, Suspension Seat Post ($257 Value)",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-stratus-white-free-support-seat-elite-headlight-suspension-seat-post-257-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Stratus White + FREE Support Seat, Elite Headlight, Suspension Seat Post ($257 Value)",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-tempest-grey-free-support-seat-elite-headlight-suspension-seat-post-257-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Tempest Grey + FREE Support Seat, Elite Headlight, Suspension Seat Post ($257 Value)",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-stratus-white-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Stratus White eTrike",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-glacier-blue-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Glacier Blue eTrike",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-phoenix-red-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Phoenix Red eTrike",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-dusk-blue-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Dusk Blue eTrike",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-750-lavender-haze-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 750 Lavender Haze eTrike",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-glacier-blue-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Glacier Blue eTrike",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-stratus-white-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Stratus White eTrike",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike2-tempest-grey-etrike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike2 Tempest Grey eTrike",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-long-range-step-thru-spare-battery-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Long-Range Step-Thru Spare Battery",
+      "year": 2026,
+      "msrp": 575
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-long-range-spare-battery-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Long-Range Spare Battery",
+      "year": 2026,
+      "msrp": 575
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-step-thru-spare-battery-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Step-Thru Spare Battery",
+      "year": 2026,
+      "msrp": 350
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-spare-battery-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Spare Battery",
+      "year": 2026,
+      "msrp": 350
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak-step-thru-10-free-rear-rack-fenders-elite-headlight-227-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak Step-Thru 1.0 + FREE Rear Rack, Fenders, Elite Headlight ($227 Value)",
+      "year": 2026,
+      "msrp": 1099
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-levelup-rack-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 LevelUp Rack",
+      "year": 2026,
+      "msrp": 79
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-step-thru-stratus-white-free-levelup-rack-79-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Step-Thru Stratus White + FREE LevelUp Rack ($79 Value)",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-tempest-grey-free-levelup-rack-79-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Tempest Grey + FREE LevelUp Rack ($79 Value)",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-tempest-grey-free-levelup-rack-comfort-seat-suspension-seat-post-elite-headlight-bike-lock-356-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Tempest Grey + FREE LevelUp Rack, Comfort Seat, Suspension Seat Post, Elite Headlight, Bike Lock ($356 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-pine-green-free-levelup-rack-suspension-seat-post-elite-headlight-bike-lock-phone-mount-365-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Pine Green + FREE LevelUp Rack, Suspension Seat Post, Elite Headlight, Bike Lock, Phone Mount ($365 Value)",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-tempest-grey-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Tempest Grey - Special Offer",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-step-thru-stratus-white-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Step-Thru Stratus White - Special Offer",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-stratus-white-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Stratus White - Special Offer",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-tempest-grey-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Tempest Grey - Special Offer",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-raindrop-blue-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Raindrop Blue - Special Offer",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-tempest-grey-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Tempest Grey - Special Offer",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-pine-green-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Pine Green - Special Offer",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-pine-green-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Pine Green eBike",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-tempest-grey-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Tempest Grey eBike",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-raindrop-blue-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Raindrop Blue eBike",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-tempest-grey-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Tempest Grey eBike",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-750-step-thru-stratus-white-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 750 Step-Thru Stratus White eBike",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-step-thru-stratus-white-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Step-Thru Stratus White eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp4-tempest-grey-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP4 Tempest Grey eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-750-high-step-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress 750 High-Step - Special Offer",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-free-xpedition-frame-bag-69-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "FREE XPedition Frame Bag ($69 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-free-xpress-fenders-59-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "FREE XPress Fenders ($59 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-free-xpress-rear-rack-89-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "FREE XPress Rear Rack ($89 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak-semi-integrated-spare-battery-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak Semi-Integrated Spare Battery",
+      "year": 2026,
+      "msrp": 575
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak-semi-integrated-long-range-spare-battery-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak Semi-Integrated Long-Range Spare Battery",
+      "year": 2026,
+      "msrp": 700
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-jw-black-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-346-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 JW Black Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($346 Value)",
+      "year": 2026,
+      "msrp": 1099
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak-battery-thermal-sleeve-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak Battery Thermal Sleeve",
+      "year": 2026,
+      "msrp": 39
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru Long-Range - Special Offer",
+      "year": 2026,
+      "msrp": 1699
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-high-step-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 High-Step Long-Range - Special Offer",
+      "year": 2026,
+      "msrp": 1699
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-high-step-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-336-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 High-Step Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($336 Value)",
+      "year": 2026,
+      "msrp": 1699
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-long-range-free-rear-rack-fenders-elite-headlight-suspension-seat-post-336-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru Long-Range + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($336 Value)",
+      "year": 2026,
+      "msrp": 1699
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-free-rear-rack-fenders-elite-headlight-suspension-seat-post-336-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($336 Value)",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-high-step-free-rear-rack-fenders-elite-headlight-suspension-seat-post-336-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 High-Step + FREE Rear Rack, Fenders, Elite Headlight, Suspension Seat Post ($336 Value)",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru - Special Offer",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-high-step-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 High-Step - Special Offer",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru Long-Range eBike",
+      "year": 2026,
+      "msrp": 1699
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-high-step-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 High-Step Long-Range eBike",
+      "year": 2026,
+      "msrp": 1699
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-high-step-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 High-Step eBike",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak2-step-thru-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak2 Step-Thru eBike",
+      "year": 2026,
+      "msrp": 1499
+    },
+    {
+      "product_id": "lectric-ebikes-xpedition-frame-bag-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPedition Frame Bag",
+      "year": 2026,
+      "msrp": 69
+    },
+    {
+      "product_id": "lectric-ebikes-xp-suspension-seat-post-89-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Suspension Seat Post ($89 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak-rear-rack-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak Rear Rack",
+      "year": 2026,
+      "msrp": 79
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak-fenders-set-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak Fenders (Set)",
+      "year": 2026,
+      "msrp": 49
+    },
+    {
+      "product_id": "lectric-ebikes-free-xpedition-essentials-package-158-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "FREE XPedition Essentials Package ($158 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-free-xp-lite-fenders-set-69-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "FREE XP Lite Fenders (Set) ($69 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-free-xp-lite-rear-rack-89-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "FREE XP Lite Rear Rack ($89 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike-rear-fender-kit-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike Rear Fender Kit",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike-front-fender-kit-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike Front Fender Kit",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-lectric-one-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "Lectric ONE Long-Range - Special Offer",
+      "year": 2026,
+      "msrp": 2399
+    },
+    {
+      "product_id": "lectric-ebikes-xpeak-winter-package-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPeak Winter Package",
+      "year": 2026,
+      "msrp": 169
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-battery-thermal-sleeve-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress Battery Thermal Sleeve",
+      "year": 2026,
+      "msrp": 39
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-sandstorm-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Sandstorm Long-Range -  Special Offer",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-lectric-blue-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Lectric Blue Long-Range -  Special Offer",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-lavender-haze-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Lavender Haze Long-Range -  Special Offer",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-jw-black-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 JW Black Long-Range -  Special Offer",
+      "year": 2026,
+      "msrp": 1099
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-arctic-white-long-range-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Arctic White Long-Range - Special Offer",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-sandstorm-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Sandstorm Long-Range eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-lectric-blue-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Lectric Blue Long-Range eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-lavender-haze-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Lavender Haze Long-Range eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-arctic-white-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Arctic White Long-Range eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-sandstorm-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Sandstorm eBike",
+      "year": 2026,
+      "msrp": 799
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-jw-black-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 JW Black Long-Range eBike",
+      "year": 2026,
+      "msrp": 1099
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-jw-black-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 JW Black eBike",
+      "year": 2026,
+      "msrp": 899
+    },
+    {
+      "product_id": "lectric-ebikes-xp-lite2-arctic-white-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Lite2 Arctic White eBike",
+      "year": 2026,
+      "msrp": 799
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-750-step-thru-special-offer-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress 750 Step-Thru - Special Offer",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-free-xpedition-frame-bag-74-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "FREE XPedition Frame Bag ($74 Value)",
+      "year": 2026,
+      "msrp": null
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-750-step-thru-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress 750 Step-Thru eBike",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-750-high-step-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress 750 High-Step eBike",
+      "year": 2026,
+      "msrp": 1299
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-step-thru-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress Step-Thru eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-high-step-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress High-Step eBike",
+      "year": 2026,
+      "msrp": 999
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-fenders-set-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress Fenders (Set)",
+      "year": 2026,
+      "msrp": 59
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-rear-rack-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress Rear Rack",
+      "year": 2026,
+      "msrp": 89
+    },
+    {
+      "product_id": "lectric-ebikes-xpress-starter-package-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPress Starter Package",
+      "year": 2026,
+      "msrp": 148
+    },
+    {
+      "product_id": "lectric-ebikes-lectric-one-long-range-free-rear-rack-fenders-220-value-2026",
+      "brand": "Lectric eBikes",
+      "model": "Lectric ONE Long-Range + FREE Rear Rack & Fenders ($220 Value)",
+      "year": 2026,
+      "msrp": 2399
+    },
+    {
+      "product_id": "lectric-ebikes-lectric-one-long-range-ebike-2026",
+      "brand": "Lectric eBikes",
+      "model": "Lectric ONE Long-Range eBike",
+      "year": 2026,
+      "msrp": 2399
+    },
+    {
+      "product_id": "lectric-ebikes-legacy-xpedition-frame-bag-2026",
+      "brand": "Lectric eBikes",
+      "model": "Legacy XPedition Frame Bag",
+      "year": 2026,
+      "msrp": 33
+    },
+    {
+      "product_id": "lectric-ebikes-xp-30-hydraulic-brake-upgrade-kit-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP 3.0 Hydraulic Brake Upgrade Kit",
+      "year": 2026,
+      "msrp": 249
+    },
+    {
+      "product_id": "lectric-ebikes-xp-trike-hitch-tow-bar-2026",
+      "brand": "Lectric eBikes",
+      "model": "XP Trike Hitch & Tow Bar",
+      "year": 2026,
+      "msrp": 74
+    },
+    {
+      "product_id": "lectric-ebikes-xpedition-essentials-package-2026",
+      "brand": "Lectric eBikes",
+      "model": "XPedition Essentials Package",
+      "year": 2026,
+      "msrp": 119
+    }
+  ]
+}

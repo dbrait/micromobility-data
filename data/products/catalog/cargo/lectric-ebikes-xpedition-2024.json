@@ -1,0 +1,81 @@
+{
+  "product_id": "lectric-ebikes-xpedition-2024",
+  "brand": {
+    "name": "Lectric eBikes",
+    "slug": "lectric-ebikes"
+  },
+  "model": "XPedition",
+  "year": 2024,
+  "category": "cargo",
+  "pricing": {
+    "msrp": 1799,
+    "msrp_currency": "USD",
+    "price_tier": "mid_range"
+  },
+  "classification": {
+    "us_class": 2
+  },
+  "motor": {
+    "type": "rear_hub",
+    "brand": "Lectric",
+    "nominal_watts": 750,
+    "peak_watts": null,
+    "torque_nm": null
+  },
+  "throttle": {
+    "equipped": true
+  },
+  "battery": {
+    "capacity_wh": 624,
+    "voltage": 48,
+    "removable": false
+  },
+  "range": {
+    "claimed_min_miles": null,
+    "claimed_max_miles": 60
+  },
+  "speed": {
+    "top_assisted_mph": 28
+  },
+  "frame": {
+    "material": "aluminum",
+    "style": null,
+    "max_rider_weight_lbs": null
+  },
+  "weight": {
+    "bike_lbs": 75
+  },
+  "wheels": {
+    "size_inches": 20
+  },
+  "brakes": {
+    "type": "hydraulic_disc"
+  },
+  "drivetrain": {
+    "speeds": 7
+  },
+  "display": {
+    "equipped": true
+  },
+  "media": {
+    "images": []
+  },
+  "availability": {
+    "status": "in_stock",
+    "direct_purchase_url": "https://lectricebikes.com/products/xpedition",
+    "regions": [
+      "US"
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-01-27T17:42:26.696Z",
+    "updated_at": "2026-01-27T17:42:26.696Z",
+    "data_sources": [
+      {
+        "name": "manual",
+        "last_verified": "2026-01-27"
+      }
+    ],
+    "completeness_score": 83
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "city_id": "us-ca-san-francisco",
+  "name": "San Francisco",
+  "country_code": "US",
+  "country": "United States",
+  "state_province": "California",
+  "population": 874961,
+  "coordinates": {
+    "lat": 37.7749,
+    "lng": -122.4194
+  },
+  "overall_score": 74,
+  "grade": "B",
+  "data_completeness": 78,
+  "confidence": "medium",
+  "category_scores": {
+    "infrastructure": {
+      "score": 72,
+      "completeness": 100,
+      "factors": {
+        "bike_lane_km": 450,
+        "bike_lane_km_per_capita": 5.1,
+        "protected_lanes_pct": 25,
+        "bike_parking_spots": 15000,
+        "bike_parking_per_capita": 171,
+        "charging_stations": 12,
+        "bike_share_stations": 320,
+        "network_connectivity": 65
+      }
+    },
+    "safety": {
+      "score": 58,
+      "completeness": 80,
+      "factors": {
+        "cyclist_fatalities_per_100k": 1.8,
+        "cyclist_injuries_per_100k": 180,
+        "traffic_calming_score": 55,
+        "speed_limit_avg": 40,
+        "perceived_safety_score": 55
+      }
+    },
+    "regulatory": {
+      "score": 82,
+      "completeness": 100,
+      "jurisdiction_id": "us-ca-san-francisco",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 45,
+        "max_power_watts": 750,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "age_restriction": 16,
+        "regulatory_clarity_score": 80
+      }
+    },
+    "geography": {
+      "score": 85,
+      "completeness": 100,
+      "factors": {
+        "avg_elevation_change_m": 280,
+        "min_elevation_m": 0,
+        "max_elevation_m": 280,
+        "hilliness_score": 75,
+        "city_area_km2": 121,
+        "avg_commute_distance_km": 8.5,
+        "density_per_km2": 7230,
+        "compactness_score": 78
+      }
+    },
+    "weather": {
+      "score": 88,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 310,
+        "avg_annual_precipitation_mm": 500,
+        "rainy_days_per_year": 67,
+        "avg_temp_summer_c": 17,
+        "avg_temp_winter_c": 11,
+        "snow_days_per_year": 0,
+        "extreme_heat_days": 3,
+        "extreme_cold_days": 0,
+        "avg_wind_speed_kmh": 14
+      }
+    },
+    "culture": {
+      "score": 68,
+      "completeness": 70,
+      "factors": {
+        "bike_mode_share_pct": 4.5,
+        "bike_shops_per_100k": 12,
+        "ebike_dealers_per_100k": 8,
+        "advocacy_groups": 8,
+        "public_perception_score": 70
+      }
+    },
+    "cost_practicality": {
+      "score": 72,
+      "completeness": 80,
+      "factors": {
+        "monthly_parking_cost_usd": 350,
+        "gas_price_per_liter_usd": 1.45,
+        "public_transit_monthly_usd": 81,
+        "bike_theft_rate_per_100k": 1800,
+        "secure_storage_availability": 55,
+        "ebike_purchase_incentives": true,
+        "incentive_amount_usd": 300
+      }
+    }
+  },
+  "highlights": [
+    "Excellent weather for year-round riding (310 days)",
+    "Hills perfect for e-bike advantages",
+    "Strong regulatory support with incentives",
+    "Large bike share network"
+  ],
+  "challenges": [
+    "Safety needs improvement (58/100)",
+    "High bike theft rate",
+    "Limited protected bike lanes (25%)",
+    "Lower bike mode share than potential"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "SFMTA",
+        "url": "https://www.sfmta.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Internal Regulations Database",
+        "url": null,
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "category": "folding",
+  "count": 2,
+  "products": [
+    {
+      "product_id": "rad-power-bikes-radexpand-5-plus-electric-folding-bike-2026",
+      "brand": "Rad Power Bikes",
+      "model": "RadExpand™ 5 Plus Electric Folding Bike",
+      "year": 2026,
+      "msrp": 1399
+    },
+    {
+      "product_id": "aventon-sinch-2026",
+      "brand": "Aventon",
+      "model": "Sinch",
+      "year": 2026,
+      "msrp": 1799
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "city_id": "ca-qc-montreal",
+  "name": "Montreal",
+  "country_code": "CA",
+  "country": "Canada",
+  "state_province": "Quebec",
+  "population": 1762976,
+  "coordinates": {
+    "lat": 45.5017,
+    "lng": -73.5673
+  },
+  "overall_score": 76,
+  "grade": "B",
+  "data_completeness": 74,
+  "confidence": "medium",
+  "category_scores": {
+    "infrastructure": {
+      "score": 80,
+      "completeness": 95,
+      "factors": {
+        "bike_lane_km": 900,
+        "bike_lane_km_per_capita": 5.1,
+        "protected_lanes_pct": 45,
+        "bike_parking_spots": 42000,
+        "bike_parking_per_capita": 238,
+        "charging_stations": 18,
+        "bike_share_stations": 780,
+        "network_connectivity": 75
+      }
+    },
+    "safety": {
+      "score": 68,
+      "completeness": 75,
+      "factors": {
+        "cyclist_fatalities_per_100k": 1.2,
+        "cyclist_injuries_per_100k": 130,
+        "traffic_calming_score": 65,
+        "speed_limit_avg": 40,
+        "perceived_safety_score": 68
+      }
+    },
+    "regulatory": {
+      "score": 82,
+      "completeness": 80,
+      "jurisdiction_id": "ca",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 32,
+        "max_power_watts": 500,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "regulatory_clarity_score": 78
+      }
+    },
+    "geography": {
+      "score": 72,
+      "completeness": 80,
+      "factors": {
+        "avg_elevation_change_m": 65,
+        "hilliness_score": 30,
+        "city_area_km2": 431,
+        "avg_commute_distance_km": 9.5,
+        "density_per_km2": 4090,
+        "compactness_score": 72
+      }
+    },
+    "weather": {
+      "score": 52,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 180,
+        "avg_annual_precipitation_mm": 1000,
+        "rainy_days_per_year": 115,
+        "avg_temp_summer_c": 21,
+        "avg_temp_winter_c": -8,
+        "snow_days_per_year": 60,
+        "extreme_heat_days": 8,
+        "extreme_cold_days": 45,
+        "avg_wind_speed_kmh": 14
+      }
+    },
+    "culture": {
+      "score": 82,
+      "completeness": 75,
+      "factors": {
+        "bike_mode_share_pct": 8.5,
+        "bike_shops_per_100k": 14,
+        "ebike_dealers_per_100k": 7,
+        "advocacy_groups": 10,
+        "public_perception_score": 80
+      }
+    },
+    "cost_practicality": {
+      "score": 75,
+      "completeness": 70,
+      "factors": {
+        "monthly_parking_cost_usd": 200,
+        "gas_price_per_liter_usd": 1.45,
+        "public_transit_monthly_usd": 90,
+        "bike_theft_rate_per_100k": 750,
+        "secure_storage_availability": 60,
+        "ebike_purchase_incentives": true,
+        "incentive_amount_usd": 600
+      }
+    }
+  },
+  "highlights": [
+    "Strong infrastructure with 45% protected lanes",
+    "Large BIXI bike share network (780 stations)",
+    "Good bike culture with 8.5% mode share",
+    "E-bike purchase incentives available"
+  ],
+  "challenges": [
+    "Harsh winters significantly limit riding season",
+    "Snow and ice for 4+ months",
+    "Some safety concerns remain"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Ville de Montréal",
+        "url": "https://montreal.ca/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

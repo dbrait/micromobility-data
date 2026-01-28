@@ -1,0 +1,147 @@
+{
+  "city_id": "fr-paris",
+  "name": "Paris",
+  "country_code": "FR",
+  "country": "France",
+  "state_province": "Île-de-France",
+  "population": 2161000,
+  "coordinates": {
+    "lat": 48.8566,
+    "lng": 2.3522
+  },
+  "overall_score": 81,
+  "grade": "A",
+  "data_completeness": 80,
+  "confidence": "high",
+  "category_scores": {
+    "infrastructure": {
+      "score": 82,
+      "completeness": 100,
+      "factors": {
+        "bike_lane_km": 1090,
+        "bike_lane_km_per_capita": 5.0,
+        "protected_lanes_pct": 55,
+        "bike_parking_spots": 65000,
+        "bike_parking_per_capita": 301,
+        "charging_stations": 40,
+        "bike_share_stations": 1400,
+        "network_connectivity": 80
+      }
+    },
+    "safety": {
+      "score": 70,
+      "completeness": 80,
+      "factors": {
+        "cyclist_fatalities_per_100k": 1.1,
+        "cyclist_injuries_per_100k": 140,
+        "traffic_calming_score": 70,
+        "speed_limit_avg": 30,
+        "perceived_safety_score": 68
+      }
+    },
+    "regulatory": {
+      "score": 88,
+      "completeness": 90,
+      "jurisdiction_id": "eu",
+      "factors": {
+        "ebike_legal_status": "fully_legal",
+        "max_speed_kmh": 25,
+        "max_power_watts": 250,
+        "bike_lane_access": true,
+        "path_access": true,
+        "sidewalk_access": false,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": false,
+        "regulatory_clarity_score": 88
+      }
+    },
+    "geography": {
+      "score": 85,
+      "completeness": 85,
+      "factors": {
+        "avg_elevation_change_m": 60,
+        "hilliness_score": 25,
+        "city_area_km2": 105,
+        "avg_commute_distance_km": 6,
+        "density_per_km2": 20580,
+        "compactness_score": 95
+      }
+    },
+    "weather": {
+      "score": 72,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 255,
+        "avg_annual_precipitation_mm": 640,
+        "rainy_days_per_year": 111,
+        "avg_temp_summer_c": 20,
+        "avg_temp_winter_c": 5,
+        "snow_days_per_year": 12,
+        "extreme_heat_days": 8,
+        "extreme_cold_days": 5,
+        "avg_wind_speed_kmh": 12
+      }
+    },
+    "culture": {
+      "score": 80,
+      "completeness": 85,
+      "factors": {
+        "bike_mode_share_pct": 11,
+        "ebike_mode_share_pct": 3,
+        "bike_shops_per_100k": 12,
+        "ebike_dealers_per_100k": 6,
+        "cycling_events_per_year": 30,
+        "advocacy_groups": 15,
+        "public_perception_score": 78
+      }
+    },
+    "cost_practicality": {
+      "score": 85,
+      "completeness": 80,
+      "factors": {
+        "monthly_parking_cost_usd": 320,
+        "gas_price_per_liter_usd": 1.95,
+        "public_transit_monthly_usd": 84,
+        "bike_theft_rate_per_100k": 700,
+        "secure_storage_availability": 65,
+        "ebike_purchase_incentives": true,
+        "incentive_amount_usd": 500
+      }
+    }
+  },
+  "highlights": [
+    "Massive Vélib bike share network (1400 stations)",
+    "Very compact city - easy to bike everywhere",
+    "Strong recent investment in protected lanes",
+    "30 km/h speed limits citywide",
+    "E-bike incentives available"
+  ],
+  "challenges": [
+    "Dense traffic can be challenging",
+    "Some areas still lack infrastructure",
+    "Parking costs high but incentivizes biking"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Ville de Paris",
+        "url": "https://www.paris.fr/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "category": "fat_tire",
+  "count": 2,
+  "products": [
+    {
+      "product_id": "aventon-aventure-2026",
+      "brand": "Aventon",
+      "model": "Aventure",
+      "year": 2026,
+      "msrp": 2899
+    },
+    {
+      "product_id": "aventon-aventure-3-2026",
+      "brand": "Aventon",
+      "model": "Aventure 3",
+      "year": 2026,
+      "msrp": 1999
+    }
+  ]
+}

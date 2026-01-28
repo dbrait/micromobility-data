@@ -1,0 +1,81 @@
+{
+  "product_id": "velotric-discover-2-2024",
+  "brand": {
+    "name": "Velotric",
+    "slug": "velotric"
+  },
+  "model": "Discover 2",
+  "year": 2024,
+  "category": "commuter",
+  "pricing": {
+    "msrp": 1599,
+    "msrp_currency": "USD",
+    "price_tier": "mid_range"
+  },
+  "classification": {
+    "us_class": 1
+  },
+  "motor": {
+    "type": "rear_hub",
+    "brand": "Velotric",
+    "nominal_watts": 500,
+    "peak_watts": null,
+    "torque_nm": null
+  },
+  "throttle": {
+    "equipped": false
+  },
+  "battery": {
+    "capacity_wh": 692,
+    "voltage": 48,
+    "removable": false
+  },
+  "range": {
+    "claimed_min_miles": null,
+    "claimed_max_miles": 65
+  },
+  "speed": {
+    "top_assisted_mph": 25
+  },
+  "frame": {
+    "material": "aluminum",
+    "style": null,
+    "max_rider_weight_lbs": null
+  },
+  "weight": {
+    "bike_lbs": 65
+  },
+  "wheels": {
+    "size_inches": 27.5
+  },
+  "brakes": {
+    "type": "hydraulic_disc"
+  },
+  "drivetrain": {
+    "speeds": 8
+  },
+  "display": {
+    "equipped": true
+  },
+  "media": {
+    "images": []
+  },
+  "availability": {
+    "status": "in_stock",
+    "direct_purchase_url": "https://www.velotricbike.com/products/velotric-discover-2",
+    "regions": [
+      "US"
+    ]
+  },
+  "metadata": {
+    "created_at": "2026-01-27T17:42:26.702Z",
+    "updated_at": "2026-01-27T17:42:26.702Z",
+    "data_sources": [
+      {
+        "name": "manual",
+        "last_verified": "2026-01-27"
+      }
+    ],
+    "completeness_score": 83
+  }
+}

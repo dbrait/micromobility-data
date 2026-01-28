@@ -1,0 +1,927 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ebikefacts.com/schemas/product.json",
+  "title": "E-Bike Product Schema",
+  "description": "Schema for e-bike product specifications database",
+  "type": "object",
+  "required": ["product_id", "brand", "model", "category", "year"],
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Unique identifier (brand-model-year format)",
+      "pattern": "^[a-z0-9-]+$",
+      "examples": ["rad-power-radrunner-3-plus-2024", "trek-domane-plus-slr-7-2024"]
+    },
+    "brand": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Brand/manufacturer name",
+          "examples": ["Rad Power Bikes", "Trek", "Specialized"]
+        },
+        "slug": {
+          "type": "string",
+          "description": "URL-friendly brand identifier",
+          "examples": ["rad-power-bikes", "trek", "specialized"]
+        },
+        "country": {
+          "type": "string",
+          "description": "Brand headquarters country",
+          "examples": ["USA", "Germany", "Netherlands"]
+        },
+        "website": {
+          "type": "string",
+          "format": "uri",
+          "description": "Official brand website"
+        }
+      }
+    },
+    "model": {
+      "type": "string",
+      "description": "Model name",
+      "examples": ["RadRunner 3 Plus", "Domane+ SLR 7"]
+    },
+    "model_variant": {
+      "type": "string",
+      "description": "Specific variant or trim level",
+      "examples": ["Step-Thru", "High-Step", "ST", "LT"]
+    },
+    "year": {
+      "type": "integer",
+      "description": "Model year",
+      "minimum": 2010,
+      "maximum": 2030
+    },
+    "category": {
+      "type": "string",
+      "description": "Primary bike category",
+      "enum": [
+        "commuter",
+        "city",
+        "cruiser",
+        "cargo",
+        "mountain",
+        "road",
+        "gravel",
+        "folding",
+        "fat_tire",
+        "hunting",
+        "trike",
+        "tandem",
+        "kids",
+        "speed_pedelec",
+        "moped_style",
+        "other"
+      ]
+    },
+    "subcategory": {
+      "type": "string",
+      "description": "More specific category",
+      "examples": ["hardtail", "full_suspension", "front_loader", "longtail", "mid_tail"]
+    },
+    "intended_use": {
+      "type": "array",
+      "description": "Intended use cases",
+      "items": {
+        "type": "string",
+        "enum": [
+          "commuting",
+          "recreation",
+          "fitness",
+          "cargo_hauling",
+          "child_transport",
+          "delivery",
+          "off_road",
+          "trail_riding",
+          "touring",
+          "hunting",
+          "beach",
+          "urban"
+        ]
+      }
+    },
+    "pricing": {
+      "type": "object",
+      "description": "Pricing information",
+      "properties": {
+        "msrp": {
+          "type": "number",
+          "description": "Manufacturer suggested retail price (USD)",
+          "minimum": 0
+        },
+        "msrp_currency": {
+          "type": "string",
+          "default": "USD",
+          "examples": ["USD", "EUR", "GBP", "CAD"]
+        },
+        "sale_price": {
+          "type": "number",
+          "description": "Current sale price if on sale",
+          "minimum": 0
+        },
+        "price_tier": {
+          "type": "string",
+          "description": "Price category",
+          "enum": ["budget", "mid_range", "premium", "luxury"]
+        },
+        "price_history": {
+          "type": "array",
+          "description": "Historical price data",
+          "items": {
+            "type": "object",
+            "properties": {
+              "date": { "type": "string", "format": "date" },
+              "price": { "type": "number" },
+              "source": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "classification": {
+      "type": "object",
+      "description": "Regulatory classification",
+      "properties": {
+        "us_class": {
+          "type": "integer",
+          "description": "US e-bike class (1, 2, or 3)",
+          "enum": [1, 2, 3]
+        },
+        "eu_type": {
+          "type": "string",
+          "description": "EU classification",
+          "enum": ["epac", "speed_pedelec", "l1e-a", "l1e-b"]
+        },
+        "ul_certified": {
+          "type": "boolean",
+          "description": "UL 2849 certified for electrical safety"
+        },
+        "ul_certification_number": {
+          "type": "string"
+        }
+      }
+    },
+    "motor": {
+      "type": "object",
+      "description": "Motor specifications",
+      "properties": {
+        "type": {
+          "type": "string",
+          "description": "Motor mounting type",
+          "enum": ["mid_drive", "rear_hub", "front_hub", "dual", "friction"]
+        },
+        "brand": {
+          "type": "string",
+          "description": "Motor manufacturer",
+          "examples": ["Bosch", "Shimano", "Bafang", "Yamaha", "Brose", "TQ", "Fazua"]
+        },
+        "model": {
+          "type": "string",
+          "description": "Specific motor model",
+          "examples": ["Performance Line CX", "STEPS EP8", "M620", "PW-X3"]
+        },
+        "nominal_watts": {
+          "type": "integer",
+          "description": "Continuous rated power in watts",
+          "examples": [250, 350, 500, 750]
+        },
+        "peak_watts": {
+          "type": "integer",
+          "description": "Peak power output in watts",
+          "examples": [500, 750, 1000, 1500]
+        },
+        "torque_nm": {
+          "type": "number",
+          "description": "Maximum torque in Newton-meters",
+          "examples": [50, 65, 75, 85, 120]
+        },
+        "assist_levels": {
+          "type": "integer",
+          "description": "Number of pedal assist levels",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "cadence_sensor": {
+          "type": "boolean",
+          "description": "Has cadence-based pedal assist"
+        },
+        "torque_sensor": {
+          "type": "boolean",
+          "description": "Has torque-based pedal assist"
+        }
+      }
+    },
+    "throttle": {
+      "type": "object",
+      "description": "Throttle specifications",
+      "properties": {
+        "equipped": {
+          "type": "boolean",
+          "description": "Has throttle capability"
+        },
+        "type": {
+          "type": "string",
+          "description": "Throttle type",
+          "enum": ["thumb", "twist", "trigger", "none"]
+        },
+        "max_speed_mph": {
+          "type": "number",
+          "description": "Maximum throttle-only speed in mph"
+        }
+      }
+    },
+    "battery": {
+      "type": "object",
+      "description": "Battery specifications",
+      "properties": {
+        "brand": {
+          "type": "string",
+          "description": "Battery pack manufacturer",
+          "examples": ["Samsung", "LG", "Panasonic", "Bosch"]
+        },
+        "capacity_wh": {
+          "type": "number",
+          "description": "Battery capacity in watt-hours",
+          "examples": [400, 500, 625, 720, 1000]
+        },
+        "capacity_ah": {
+          "type": "number",
+          "description": "Battery capacity in amp-hours"
+        },
+        "voltage": {
+          "type": "number",
+          "description": "Nominal voltage",
+          "examples": [36, 48, 52]
+        },
+        "cell_type": {
+          "type": "string",
+          "description": "Battery cell chemistry",
+          "examples": ["21700", "18650"]
+        },
+        "cell_brand": {
+          "type": "string",
+          "description": "Cell manufacturer",
+          "examples": ["Samsung", "LG", "Panasonic", "EVE"]
+        },
+        "removable": {
+          "type": "boolean",
+          "description": "Battery is removable for charging"
+        },
+        "integrated": {
+          "type": "boolean",
+          "description": "Battery is integrated into frame"
+        },
+        "dual_battery": {
+          "type": "boolean",
+          "description": "Supports dual battery configuration"
+        },
+        "second_battery_wh": {
+          "type": "number",
+          "description": "Optional second battery capacity"
+        },
+        "charge_time_hours": {
+          "type": "number",
+          "description": "Time to full charge in hours"
+        },
+        "charger_watts": {
+          "type": "integer",
+          "description": "Included charger wattage",
+          "examples": [84, 168, 252]
+        },
+        "charge_cycles": {
+          "type": "integer",
+          "description": "Expected charge cycles before degradation"
+        }
+      }
+    },
+    "range": {
+      "type": "object",
+      "description": "Range estimates",
+      "properties": {
+        "claimed_min_miles": {
+          "type": "number",
+          "description": "Manufacturer minimum range claim (miles)"
+        },
+        "claimed_max_miles": {
+          "type": "number",
+          "description": "Manufacturer maximum range claim (miles)"
+        },
+        "tested_miles": {
+          "type": "number",
+          "description": "Independent test result (miles)"
+        },
+        "tested_conditions": {
+          "type": "string",
+          "description": "Test conditions for tested_miles",
+          "examples": ["flat terrain, 150lb rider, eco mode"]
+        },
+        "user_reported_avg_miles": {
+          "type": "number",
+          "description": "Average user-reported range"
+        }
+      }
+    },
+    "speed": {
+      "type": "object",
+      "description": "Speed specifications",
+      "properties": {
+        "top_assisted_mph": {
+          "type": "number",
+          "description": "Maximum pedal-assist speed (mph)",
+          "examples": [20, 28]
+        },
+        "top_assisted_kmh": {
+          "type": "number",
+          "description": "Maximum pedal-assist speed (km/h)",
+          "examples": [25, 32, 45]
+        },
+        "throttle_max_mph": {
+          "type": "number",
+          "description": "Maximum throttle-only speed (mph)"
+        },
+        "speed_limiter_adjustable": {
+          "type": "boolean",
+          "description": "Speed limit can be adjusted in settings"
+        }
+      }
+    },
+    "frame": {
+      "type": "object",
+      "description": "Frame specifications",
+      "properties": {
+        "material": {
+          "type": "string",
+          "description": "Primary frame material",
+          "enum": ["aluminum", "carbon", "steel", "titanium", "chromoly"]
+        },
+        "style": {
+          "type": "string",
+          "description": "Frame style",
+          "enum": ["diamond", "step_through", "step_over", "mixte", "folding", "cargo"]
+        },
+        "sizes_available": {
+          "type": "array",
+          "description": "Available frame sizes",
+          "items": {
+            "type": "string"
+          },
+          "examples": [["S", "M", "L", "XL"], ["One Size"], ["15\"", "17\"", "19\"", "21\""]]
+        },
+        "standover_height_inches": {
+          "type": "object",
+          "description": "Standover height by size",
+          "additionalProperties": { "type": "number" }
+        },
+        "rider_height_range": {
+          "type": "object",
+          "description": "Recommended rider height range",
+          "properties": {
+            "min_inches": { "type": "number" },
+            "max_inches": { "type": "number" },
+            "min_cm": { "type": "number" },
+            "max_cm": { "type": "number" }
+          }
+        },
+        "max_rider_weight_lbs": {
+          "type": "integer",
+          "description": "Maximum rider weight capacity"
+        },
+        "max_total_weight_lbs": {
+          "type": "integer",
+          "description": "Maximum total weight capacity (rider + cargo)"
+        }
+      }
+    },
+    "weight": {
+      "type": "object",
+      "description": "Weight specifications",
+      "properties": {
+        "bike_lbs": {
+          "type": "number",
+          "description": "Total bike weight in pounds"
+        },
+        "bike_kg": {
+          "type": "number",
+          "description": "Total bike weight in kilograms"
+        },
+        "battery_lbs": {
+          "type": "number",
+          "description": "Battery weight in pounds"
+        },
+        "without_battery_lbs": {
+          "type": "number",
+          "description": "Bike weight without battery"
+        }
+      }
+    },
+    "dimensions": {
+      "type": "object",
+      "description": "Physical dimensions",
+      "properties": {
+        "length_inches": { "type": "number" },
+        "width_inches": { "type": "number" },
+        "height_inches": { "type": "number" },
+        "wheelbase_inches": { "type": "number" },
+        "folded_length_inches": { "type": "number" },
+        "folded_width_inches": { "type": "number" },
+        "folded_height_inches": { "type": "number" }
+      }
+    },
+    "wheels": {
+      "type": "object",
+      "description": "Wheel specifications",
+      "properties": {
+        "size_inches": {
+          "type": "number",
+          "description": "Wheel diameter in inches",
+          "examples": [16, 20, 24, 26, 27.5, 29]
+        },
+        "size_iso": {
+          "type": "string",
+          "description": "ISO/ETRTO wheel size",
+          "examples": ["622", "584", "559"]
+        },
+        "rim_material": {
+          "type": "string",
+          "enum": ["aluminum", "carbon"]
+        },
+        "rim_type": {
+          "type": "string",
+          "enum": ["single_wall", "double_wall"]
+        },
+        "spokes": {
+          "type": "integer",
+          "description": "Number of spokes per wheel"
+        }
+      }
+    },
+    "tires": {
+      "type": "object",
+      "description": "Tire specifications",
+      "properties": {
+        "brand": {
+          "type": "string",
+          "examples": ["Schwalbe", "Maxxis", "Kenda", "CST"]
+        },
+        "model": {
+          "type": "string",
+          "examples": ["Super Moto-X", "Pick Up", "Juggernaut"]
+        },
+        "width_inches": {
+          "type": "number",
+          "description": "Tire width in inches",
+          "examples": [2.0, 2.4, 3.0, 4.0]
+        },
+        "size_designation": {
+          "type": "string",
+          "description": "Full tire size",
+          "examples": ["26x4.0", "27.5x2.4", "700x45c"]
+        },
+        "type": {
+          "type": "string",
+          "enum": ["slick", "semi_slick", "knobby", "fat", "studded"]
+        },
+        "puncture_protection": {
+          "type": "boolean"
+        },
+        "reflective_sidewall": {
+          "type": "boolean"
+        },
+        "tubeless_ready": {
+          "type": "boolean"
+        }
+      }
+    },
+    "brakes": {
+      "type": "object",
+      "description": "Brake specifications",
+      "properties": {
+        "type": {
+          "type": "string",
+          "description": "Brake type",
+          "enum": ["hydraulic_disc", "mechanical_disc", "rim", "coaster", "drum"]
+        },
+        "brand": {
+          "type": "string",
+          "examples": ["Shimano", "Tektro", "SRAM", "Magura", "Zoom"]
+        },
+        "model": {
+          "type": "string",
+          "examples": ["Deore", "Auriga", "Guide T"]
+        },
+        "rotor_size_front_mm": {
+          "type": "integer",
+          "description": "Front rotor diameter in mm",
+          "examples": [160, 180, 203]
+        },
+        "rotor_size_rear_mm": {
+          "type": "integer",
+          "description": "Rear rotor diameter in mm"
+        },
+        "motor_cutoff": {
+          "type": "boolean",
+          "description": "Brakes cut motor power when engaged"
+        }
+      }
+    },
+    "drivetrain": {
+      "type": "object",
+      "description": "Drivetrain/gearing specifications",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["derailleur", "internal_hub", "single_speed", "cvt", "automatic"]
+        },
+        "brand": {
+          "type": "string",
+          "examples": ["Shimano", "SRAM", "Enviolo", "Rohloff", "microSHIFT"]
+        },
+        "model": {
+          "type": "string",
+          "examples": ["Altus", "Deore", "GX Eagle", "Enviolo 380"]
+        },
+        "speeds": {
+          "type": "integer",
+          "description": "Number of gears",
+          "examples": [1, 7, 8, 9, 10, 11, 12]
+        },
+        "front_chainring": {
+          "type": "string",
+          "description": "Front chainring size(s)",
+          "examples": ["42T", "38T", "34T"]
+        },
+        "rear_cassette": {
+          "type": "string",
+          "description": "Rear cassette range",
+          "examples": ["11-42T", "11-46T", "10-52T"]
+        },
+        "chain_brand": {
+          "type": "string"
+        },
+        "belt_drive": {
+          "type": "boolean",
+          "description": "Uses belt instead of chain"
+        },
+        "belt_brand": {
+          "type": "string",
+          "examples": ["Gates Carbon Drive"]
+        }
+      }
+    },
+    "suspension": {
+      "type": "object",
+      "description": "Suspension specifications",
+      "properties": {
+        "front": {
+          "type": "object",
+          "properties": {
+            "equipped": { "type": "boolean" },
+            "type": {
+              "type": "string",
+              "enum": ["coil", "air", "none"]
+            },
+            "brand": { "type": "string" },
+            "model": { "type": "string" },
+            "travel_mm": {
+              "type": "integer",
+              "description": "Fork travel in mm"
+            },
+            "lockout": { "type": "boolean" }
+          }
+        },
+        "rear": {
+          "type": "object",
+          "properties": {
+            "equipped": { "type": "boolean" },
+            "type": {
+              "type": "string",
+              "enum": ["coil", "air", "none"]
+            },
+            "brand": { "type": "string" },
+            "model": { "type": "string" },
+            "travel_mm": { "type": "integer" }
+          }
+        },
+        "seatpost": {
+          "type": "object",
+          "properties": {
+            "suspension": { "type": "boolean" },
+            "dropper": { "type": "boolean" },
+            "travel_mm": { "type": "integer" }
+          }
+        }
+      }
+    },
+    "display": {
+      "type": "object",
+      "description": "Display/computer specifications",
+      "properties": {
+        "equipped": { "type": "boolean" },
+        "brand": {
+          "type": "string",
+          "examples": ["Bosch", "Shimano", "Bafang", "KT-LCD"]
+        },
+        "model": {
+          "type": "string",
+          "examples": ["Kiox 300", "Purion 200", "SC-E8000"]
+        },
+        "type": {
+          "type": "string",
+          "enum": ["lcd", "led", "color_lcd", "tft"]
+        },
+        "size_inches": { "type": "number" },
+        "color": { "type": "boolean" },
+        "backlit": { "type": "boolean" },
+        "removable": { "type": "boolean" },
+        "metrics_displayed": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "speed",
+              "distance",
+              "odometer",
+              "battery_level",
+              "assist_level",
+              "power_output",
+              "cadence",
+              "heart_rate",
+              "navigation",
+              "clock",
+              "trip_time",
+              "calories",
+              "range_estimate"
+            ]
+          }
+        }
+      }
+    },
+    "connectivity": {
+      "type": "object",
+      "description": "Smart/connectivity features",
+      "properties": {
+        "bluetooth": { "type": "boolean" },
+        "ant_plus": { "type": "boolean" },
+        "wifi": { "type": "boolean" },
+        "gps": { "type": "boolean" },
+        "cellular": { "type": "boolean" },
+        "usb_charging": { "type": "boolean" },
+        "app_name": {
+          "type": "string",
+          "description": "Companion app name",
+          "examples": ["Bosch eBike Flow", "Specialized Mission Control", "Rad Power Bikes"]
+        },
+        "app_features": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "ride_tracking",
+              "navigation",
+              "motor_tuning",
+              "theft_tracking",
+              "diagnostics",
+              "firmware_updates",
+              "social_features",
+              "fitness_sync"
+            ]
+          }
+        },
+        "over_the_air_updates": { "type": "boolean" },
+        "anti_theft": {
+          "type": "object",
+          "properties": {
+            "gps_tracking": { "type": "boolean" },
+            "alarm": { "type": "boolean" },
+            "remote_lock": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "lights": {
+      "type": "object",
+      "description": "Lighting specifications",
+      "properties": {
+        "front": {
+          "type": "object",
+          "properties": {
+            "included": { "type": "boolean" },
+            "integrated": { "type": "boolean", "description": "Powered by main battery" },
+            "lumens": { "type": "integer" }
+          }
+        },
+        "rear": {
+          "type": "object",
+          "properties": {
+            "included": { "type": "boolean" },
+            "integrated": { "type": "boolean" },
+            "brake_light": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "cargo": {
+      "type": "object",
+      "description": "Cargo/carrying capacity",
+      "properties": {
+        "rear_rack_included": { "type": "boolean" },
+        "rear_rack_capacity_lbs": { "type": "integer" },
+        "front_rack_included": { "type": "boolean" },
+        "front_rack_capacity_lbs": { "type": "integer" },
+        "cargo_area_included": { "type": "boolean" },
+        "cargo_area_volume_liters": { "type": "number" },
+        "passenger_capable": { "type": "boolean" },
+        "max_passengers": { "type": "integer" },
+        "child_seat_compatible": { "type": "boolean" },
+        "fenders_included": { "type": "boolean" }
+      }
+    },
+    "accessories_included": {
+      "type": "array",
+      "description": "Accessories included with purchase",
+      "items": {
+        "type": "string",
+        "enum": [
+          "fenders",
+          "rear_rack",
+          "front_rack",
+          "basket",
+          "kickstand",
+          "bell",
+          "mirror",
+          "lock",
+          "tool_kit",
+          "phone_mount",
+          "child_seat",
+          "panniers",
+          "cargo_cover"
+        ]
+      }
+    },
+    "colors_available": {
+      "type": "array",
+      "description": "Available color options",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "hex_code": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+          "image_url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "warranty": {
+      "type": "object",
+      "description": "Warranty information",
+      "properties": {
+        "frame_years": { "type": "integer" },
+        "motor_years": { "type": "integer" },
+        "battery_years": { "type": "integer" },
+        "components_years": { "type": "integer" },
+        "notes": { "type": "string" }
+      }
+    },
+    "ratings": {
+      "type": "object",
+      "description": "Aggregated ratings and reviews",
+      "properties": {
+        "overall_score": {
+          "type": "number",
+          "description": "Average rating (0-5 scale)",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "total_reviews": { "type": "integer" },
+        "review_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": { "type": "string" },
+              "score": { "type": "number" },
+              "count": { "type": "integer" },
+              "url": { "type": "string", "format": "uri" }
+            }
+          }
+        },
+        "category_scores": {
+          "type": "object",
+          "properties": {
+            "value": { "type": "number" },
+            "performance": { "type": "number" },
+            "comfort": { "type": "number" },
+            "build_quality": { "type": "number" },
+            "range": { "type": "number" },
+            "ease_of_use": { "type": "number" }
+          }
+        },
+        "pros": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "cons": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "availability": {
+      "type": "object",
+      "description": "Purchase availability",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["in_stock", "low_stock", "pre_order", "out_of_stock", "discontinued"]
+        },
+        "direct_purchase_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "retailers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "price": { "type": "number" },
+              "in_stock": { "type": "boolean" }
+            }
+          }
+        },
+        "regions": {
+          "type": "array",
+          "description": "Regions where available",
+          "items": {
+            "type": "string",
+            "examples": ["US", "CA", "EU", "UK", "AU"]
+          }
+        },
+        "ship_to_home": { "type": "boolean" },
+        "dealer_only": { "type": "boolean" }
+      }
+    },
+    "media": {
+      "type": "object",
+      "description": "Product media assets",
+      "properties": {
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": { "type": "string", "format": "uri" },
+              "alt": { "type": "string" },
+              "type": {
+                "type": "string",
+                "enum": ["hero", "side", "front", "rear", "detail", "lifestyle"]
+              }
+            }
+          }
+        },
+        "videos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": { "type": "string", "format": "uri" },
+              "title": { "type": "string" },
+              "type": {
+                "type": "string",
+                "enum": ["overview", "review", "how_to", "unboxing"]
+              }
+            }
+          }
+        },
+        "manual_pdf_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Data source and update information",
+      "properties": {
+        "created_at": { "type": "string", "format": "date-time" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "data_sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "last_verified": { "type": "string", "format": "date" }
+            }
+          }
+        },
+        "completeness_score": {
+          "type": "number",
+          "description": "Percentage of fields populated (0-100)"
+        },
+        "verified": { "type": "boolean" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

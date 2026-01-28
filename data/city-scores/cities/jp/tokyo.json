@@ -1,0 +1,144 @@
+{
+  "city_id": "jp-tokyo",
+  "name": "Tokyo",
+  "country_code": "JP",
+  "country": "Japan",
+  "state_province": "Tokyo",
+  "population": 13960000,
+  "coordinates": {
+    "lat": 35.6762,
+    "lng": 139.6503
+  },
+  "overall_score": 65,
+  "grade": "C+",
+  "data_completeness": 68,
+  "confidence": "medium",
+  "category_scores": {
+    "infrastructure": {
+      "score": 55,
+      "completeness": 85,
+      "factors": {
+        "bike_lane_km": 680,
+        "bike_lane_km_per_capita": 0.5,
+        "protected_lanes_pct": 15,
+        "bike_parking_spots": 800000,
+        "bike_parking_per_capita": 573,
+        "charging_stations": 25,
+        "bike_share_stations": 850,
+        "network_connectivity": 45
+      }
+    },
+    "safety": {
+      "score": 72,
+      "completeness": 70,
+      "factors": {
+        "cyclist_fatalities_per_100k": 0.9,
+        "cyclist_injuries_per_100k": 95,
+        "traffic_calming_score": 65,
+        "speed_limit_avg": 40,
+        "perceived_safety_score": 75
+      }
+    },
+    "regulatory": {
+      "score": 60,
+      "completeness": 60,
+      "factors": {
+        "ebike_legal_status": "restricted",
+        "max_speed_kmh": 24,
+        "max_power_watts": 250,
+        "bike_lane_access": true,
+        "path_access": false,
+        "sidewalk_access": true,
+        "road_access": true,
+        "license_required": false,
+        "registration_required": true,
+        "regulatory_clarity_score": 55
+      }
+    },
+    "geography": {
+      "score": 75,
+      "completeness": 80,
+      "factors": {
+        "avg_elevation_change_m": 40,
+        "hilliness_score": 25,
+        "city_area_km2": 2194,
+        "avg_commute_distance_km": 12,
+        "density_per_km2": 6363,
+        "compactness_score": 85
+      }
+    },
+    "weather": {
+      "score": 72,
+      "completeness": 100,
+      "factors": {
+        "rideable_days_per_year": 260,
+        "avg_annual_precipitation_mm": 1530,
+        "rainy_days_per_year": 100,
+        "avg_temp_summer_c": 26,
+        "avg_temp_winter_c": 6,
+        "snow_days_per_year": 5,
+        "extreme_heat_days": 25,
+        "extreme_cold_days": 0,
+        "avg_wind_speed_kmh": 12
+      }
+    },
+    "culture": {
+      "score": 62,
+      "completeness": 70,
+      "factors": {
+        "bike_mode_share_pct": 14,
+        "bike_shops_per_100k": 8,
+        "ebike_dealers_per_100k": 5,
+        "advocacy_groups": 5,
+        "public_perception_score": 65
+      }
+    },
+    "cost_practicality": {
+      "score": 68,
+      "completeness": 65,
+      "factors": {
+        "monthly_parking_cost_usd": 400,
+        "gas_price_per_liter_usd": 1.50,
+        "public_transit_monthly_usd": 150,
+        "bike_theft_rate_per_100k": 350,
+        "secure_storage_availability": 75,
+        "ebike_purchase_incentives": false
+      }
+    }
+  },
+  "highlights": [
+    "Excellent bike parking infrastructure",
+    "Very low bike theft rate",
+    "High population density supports biking",
+    "Good perceived safety"
+  ],
+  "challenges": [
+    "Limited dedicated bike lanes",
+    "Regulatory restrictions on e-bikes",
+    "Registration required",
+    "Long commute distances",
+    "Hot humid summers"
+  ],
+  "metadata": {
+    "created_at": "2026-01-28T00:00:00Z",
+    "updated_at": "2026-01-28T00:00:00Z",
+    "sources": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Open-Meteo",
+        "url": "https://open-meteo.com/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      },
+      {
+        "name": "Tokyo Metropolitan Government",
+        "url": "https://www.metro.tokyo.lg.jp/",
+        "accessed_at": "2026-01-28T00:00:00Z"
+      }
+    ],
+    "version": "1.0.0"
+  }
+}

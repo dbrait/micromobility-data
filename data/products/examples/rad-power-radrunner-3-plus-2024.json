@@ -1,0 +1,281 @@
+{
+  "product_id": "rad-power-radrunner-3-plus-2024",
+  "brand": {
+    "name": "Rad Power Bikes",
+    "slug": "rad-power-bikes",
+    "country": "USA",
+    "website": "https://www.radpowerbikes.com"
+  },
+  "model": "RadRunner 3 Plus",
+  "model_variant": null,
+  "year": 2024,
+  "category": "moped_style",
+  "subcategory": "utility",
+  "intended_use": ["commuting", "cargo_hauling", "urban", "recreation"],
+  "pricing": {
+    "msrp": 1999,
+    "msrp_currency": "USD",
+    "sale_price": null,
+    "price_tier": "mid_range"
+  },
+  "classification": {
+    "us_class": 2,
+    "eu_type": null,
+    "ul_certified": true
+  },
+  "motor": {
+    "type": "rear_hub",
+    "brand": "Rad Power Bikes",
+    "model": "Proprietary Geared Hub Motor",
+    "nominal_watts": 750,
+    "peak_watts": 1000,
+    "torque_nm": 80,
+    "assist_levels": 5,
+    "cadence_sensor": true,
+    "torque_sensor": false
+  },
+  "throttle": {
+    "equipped": true,
+    "type": "twist",
+    "max_speed_mph": 20
+  },
+  "battery": {
+    "brand": "Rad Power Bikes",
+    "capacity_wh": 672,
+    "capacity_ah": 14,
+    "voltage": 48,
+    "cell_type": "21700",
+    "cell_brand": "Samsung",
+    "removable": true,
+    "integrated": false,
+    "dual_battery": false,
+    "charge_time_hours": 6,
+    "charger_watts": 84
+  },
+  "range": {
+    "claimed_min_miles": 25,
+    "claimed_max_miles": 45,
+    "tested_miles": 35,
+    "tested_conditions": "Mixed terrain, 180lb rider, PAS 3"
+  },
+  "speed": {
+    "top_assisted_mph": 20,
+    "throttle_max_mph": 20,
+    "speed_limiter_adjustable": false
+  },
+  "frame": {
+    "material": "aluminum",
+    "style": "step_through",
+    "sizes_available": ["One Size"],
+    "rider_height_range": {
+      "min_inches": 63,
+      "max_inches": 75,
+      "min_cm": 160,
+      "max_cm": 190
+    },
+    "max_rider_weight_lbs": 275,
+    "max_total_weight_lbs": 350
+  },
+  "weight": {
+    "bike_lbs": 74,
+    "bike_kg": 33.6,
+    "battery_lbs": 7.7
+  },
+  "dimensions": {
+    "length_inches": 73,
+    "width_inches": 27,
+    "wheelbase_inches": 48
+  },
+  "wheels": {
+    "size_inches": 20,
+    "rim_material": "aluminum",
+    "rim_type": "double_wall",
+    "spokes": 36
+  },
+  "tires": {
+    "brand": "Kenda",
+    "model": "K-Rad",
+    "width_inches": 3.3,
+    "size_designation": "20x3.3",
+    "type": "semi_slick",
+    "puncture_protection": true,
+    "reflective_sidewall": true
+  },
+  "brakes": {
+    "type": "hydraulic_disc",
+    "brand": "Tektro",
+    "model": "Auriga",
+    "rotor_size_front_mm": 180,
+    "rotor_size_rear_mm": 180,
+    "motor_cutoff": true
+  },
+  "drivetrain": {
+    "type": "derailleur",
+    "brand": "Shimano",
+    "model": "Altus",
+    "speeds": 7,
+    "front_chainring": "48T",
+    "rear_cassette": "11-34T",
+    "belt_drive": false
+  },
+  "suspension": {
+    "front": {
+      "equipped": true,
+      "type": "coil",
+      "travel_mm": 60,
+      "lockout": false
+    },
+    "rear": {
+      "equipped": false
+    },
+    "seatpost": {
+      "suspension": false,
+      "dropper": false
+    }
+  },
+  "display": {
+    "equipped": true,
+    "brand": "Rad Power Bikes",
+    "model": "Backlit LCD",
+    "type": "lcd",
+    "size_inches": 2.5,
+    "color": false,
+    "backlit": true,
+    "removable": false,
+    "metrics_displayed": [
+      "speed",
+      "distance",
+      "odometer",
+      "battery_level",
+      "assist_level",
+      "trip_time"
+    ]
+  },
+  "connectivity": {
+    "bluetooth": false,
+    "usb_charging": true,
+    "app_name": null
+  },
+  "lights": {
+    "front": {
+      "included": true,
+      "integrated": true,
+      "lumens": 80
+    },
+    "rear": {
+      "included": true,
+      "integrated": true,
+      "brake_light": true
+    }
+  },
+  "cargo": {
+    "rear_rack_included": true,
+    "rear_rack_capacity_lbs": 120,
+    "front_rack_included": false,
+    "passenger_capable": true,
+    "max_passengers": 1,
+    "child_seat_compatible": true,
+    "fenders_included": true
+  },
+  "accessories_included": [
+    "fenders",
+    "rear_rack",
+    "kickstand"
+  ],
+  "colors_available": [
+    {
+      "name": "Black",
+      "hex_code": "#1a1a1a"
+    },
+    {
+      "name": "White",
+      "hex_code": "#f5f5f5"
+    }
+  ],
+  "warranty": {
+    "frame_years": 5,
+    "motor_years": 2,
+    "battery_years": 2,
+    "components_years": 1,
+    "notes": "Original purchaser only. Registration required within 30 days."
+  },
+  "ratings": {
+    "overall_score": 4.6,
+    "total_reviews": 1850,
+    "review_sources": [
+      {
+        "source": "Rad Power Bikes",
+        "score": 4.6,
+        "count": 1200,
+        "url": "https://www.radpowerbikes.com/products/radrunner-3-plus"
+      },
+      {
+        "source": "Electric Bike Review",
+        "score": 4.5,
+        "count": 1,
+        "url": "https://electricbikereview.com/rad-power-bikes/radrunner-3-plus/"
+      }
+    ],
+    "category_scores": {
+      "value": 4.8,
+      "performance": 4.4,
+      "comfort": 4.3,
+      "build_quality": 4.5,
+      "range": 4.2,
+      "ease_of_use": 4.7
+    },
+    "pros": [
+      "Excellent value for features",
+      "Passenger-capable design",
+      "Powerful motor for hills",
+      "Easy step-through frame",
+      "Integrated lights and fenders"
+    ],
+    "cons": [
+      "Heavy at 74 lbs",
+      "Single frame size limits fit",
+      "No torque sensor",
+      "Basic LCD display"
+    ]
+  },
+  "availability": {
+    "status": "in_stock",
+    "direct_purchase_url": "https://www.radpowerbikes.com/products/radrunner-3-plus",
+    "retailers": [
+      {
+        "name": "Rad Power Bikes Direct",
+        "url": "https://www.radpowerbikes.com/products/radrunner-3-plus",
+        "price": 1999,
+        "in_stock": true
+      }
+    ],
+    "regions": ["US", "CA"],
+    "ship_to_home": true,
+    "dealer_only": false
+  },
+  "media": {
+    "images": [
+      {
+        "url": "https://www.radpowerbikes.com/cdn/shop/files/RadRunner3Plus-Black-Right.jpg",
+        "alt": "RadRunner 3 Plus Black - Side View",
+        "type": "side"
+      }
+    ],
+    "videos": [],
+    "manual_pdf_url": "https://radpowerbikes.zendesk.com/hc/en-us/articles/RadRunner3Plus-Manual"
+  },
+  "metadata": {
+    "created_at": "2025-01-27T00:00:00Z",
+    "updated_at": "2025-01-27T00:00:00Z",
+    "data_sources": [
+      {
+        "name": "Rad Power Bikes Official",
+        "url": "https://www.radpowerbikes.com/products/radrunner-3-plus",
+        "last_verified": "2025-01-27"
+      }
+    ],
+    "completeness_score": 92,
+    "verified": true,
+    "notes": null
+  }
+}

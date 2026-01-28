@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "title": "E-Bike Regulations Database Index",
+    "version": "1.1",
+    "last_updated": "2025-01-27",
+    "total_jurisdictions": 35
+  },
+  "files": [
+    {
+      "filename": "us-states.json",
+      "description": "United States federal and state regulations",
+      "jurisdiction_count": 21
+    },
+    {
+      "filename": "international.json",
+      "description": "International regulations (EU, UK, Canada, Australia)",
+      "jurisdiction_count": 8
+    },
+    {
+      "filename": "us-cities.json",
+      "description": "US city-level regulations",
+      "jurisdiction_count": 10
+    }
+  ],
+  "jurisdictions": [
+    {"id": "us-federal", "name": "United States (Federal)", "type": "country", "file": "us-states.json"},
+    {"id": "us-az", "name": "Arizona", "type": "state", "file": "us-states.json"},
+    {"id": "us-ca", "name": "California", "type": "state", "file": "us-states.json"},
+    {"id": "us-co", "name": "Colorado", "type": "state", "file": "us-states.json"},
+    {"id": "us-fl", "name": "Florida", "type": "state", "file": "us-states.json"},
+    {"id": "us-ga", "name": "Georgia", "type": "state", "file": "us-states.json"},
+    {"id": "us-il", "name": "Illinois", "type": "state", "file": "us-states.json"},
+    {"id": "us-ma", "name": "Massachusetts", "type": "state", "file": "us-states.json"},
+    {"id": "us-mi", "name": "Michigan", "type": "state", "file": "us-states.json"},
+    {"id": "us-mn", "name": "Minnesota", "type": "state", "file": "us-states.json"},
+    {"id": "us-nc", "name": "North Carolina", "type": "state", "file": "us-states.json"},
+    {"id": "us-nj", "name": "New Jersey", "type": "state", "file": "us-states.json"},
+    {"id": "us-ny", "name": "New York", "type": "state", "file": "us-states.json"},
+    {"id": "us-oh", "name": "Ohio", "type": "state", "file": "us-states.json"},
+    {"id": "us-or", "name": "Oregon", "type": "state", "file": "us-states.json"},
+    {"id": "us-pa", "name": "Pennsylvania", "type": "state", "file": "us-states.json"},
+    {"id": "us-tn", "name": "Tennessee", "type": "state", "file": "us-states.json"},
+    {"id": "us-tx", "name": "Texas", "type": "state", "file": "us-states.json"},
+    {"id": "us-ut", "name": "Utah", "type": "state", "file": "us-states.json"},
+    {"id": "us-va", "name": "Virginia", "type": "state", "file": "us-states.json"},
+    {"id": "us-wa", "name": "Washington", "type": "state", "file": "us-states.json"},
+    {"id": "eu", "name": "European Union", "type": "country", "file": "international.json"},
+    {"id": "de", "name": "Germany", "type": "country", "file": "international.json"},
+    {"id": "nl", "name": "Netherlands", "type": "country", "file": "international.json"},
+    {"id": "gb", "name": "United Kingdom", "type": "country", "file": "international.json"},
+    {"id": "ca", "name": "Canada (Federal)", "type": "country", "file": "international.json"},
+    {"id": "ca-on", "name": "Ontario", "type": "province", "file": "international.json"},
+    {"id": "ca-bc", "name": "British Columbia", "type": "province", "file": "international.json"},
+    {"id": "au", "name": "Australia", "type": "country", "file": "international.json"},
+    {"id": "us-ny-nyc", "name": "New York City", "type": "city", "file": "us-cities.json"},
+    {"id": "us-ca-san-francisco", "name": "San Francisco", "type": "city", "file": "us-cities.json"},
+    {"id": "us-ca-los-angeles", "name": "Los Angeles", "type": "city", "file": "us-cities.json"},
+    {"id": "us-tx-austin", "name": "Austin", "type": "city", "file": "us-cities.json"},
+    {"id": "us-co-denver", "name": "Denver", "type": "city", "file": "us-cities.json"},
+    {"id": "us-or-portland", "name": "Portland", "type": "city", "file": "us-cities.json"},
+    {"id": "us-wa-seattle", "name": "Seattle", "type": "city", "file": "us-cities.json"},
+    {"id": "us-il-chicago", "name": "Chicago", "type": "city", "file": "us-cities.json"},
+    {"id": "us-dc", "name": "Washington D.C.", "type": "district", "file": "us-cities.json"},
+    {"id": "us-fl-miami", "name": "Miami", "type": "city", "file": "us-cities.json"}
+  ],
+  "coverage_todo": [
+    "US: Remaining 29 states",
+    "Canada: Remaining provinces (Quebec, Alberta, etc.)",
+    "EU: Individual member states (France, Spain, Italy, etc.)",
+    "Asia: Japan, China, South Korea, Taiwan, Singapore",
+    "More US cities: Boston, Philadelphia, Atlanta, Phoenix, etc."
+  ]
+}

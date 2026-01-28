@@ -1,0 +1,885 @@
+{
+  "metadata": {
+    "description": "E-bike regulations for major US cities with local ordinances",
+    "schema_version": "1.0",
+    "last_updated": "2025-01-27",
+    "notes": "City-level regulations supplement or override state rules. Always check parent jurisdiction for base rules."
+  },
+  "jurisdictions": [
+    {
+      "jurisdiction_id": "us-ny-nyc",
+      "jurisdiction_name": "New York City",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-ny",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 25,
+            "max_speed_kmh": 40,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "E-bikes prohibited in parks unless specifically permitted. Central Park and Prospect Park allow Class 1 only on designated paths. Hudson River Greenway allows e-bikes with 20 mph speed limit. Class 3 allowed on streets but not bike paths."
+      },
+      "helmet_requirements": {
+        "required": "varies_locally",
+        "notes": "Commercial delivery cyclists (including e-bike) must wear helmet. Under 14 requires helmet. Strongly recommended for all riders but not required for adults on personal e-bikes."
+      },
+      "age_requirements": {
+        "minimum_age": 16,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate any e-bike. Same as state law."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "NYC considered e-bike registration programs but none currently required. Commercial delivery e-bikes must comply with business regulations."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "White front light, red rear light required at night. Bell or horn required. Reflective material recommended."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Commercial cargo e-bikes popular for delivery. Must follow same class rules. Some loading zone access permitted.",
+        "conversion_kits": "Must meet class specifications when installed",
+        "speed_pedelecs": "Not recognized as separate category. Faster e-bikes may be classified as motorized scooters.",
+        "other": "E-scooters legalized in 2020. Max 15 mph for e-scooters. Shared e-bike/scooter programs (Citi Bike, Lime, etc.) operate under city permits. Lithium battery safety regulations being developed following fire incidents."
+      },
+      "sources": [
+        {
+          "title": "NYC DOT E-Bike and E-Scooter Information",
+          "url": "https://www.nyc.gov/html/dot/html/bicyclists/ebikes.shtml",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "NYC Parks E-Bike Rules",
+          "url": "https://www.nycgovparks.org/rules/section-4-14",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2020-04-01",
+      "pending_changes": "City considering additional lithium battery safety requirements for e-bikes stored in residential buildings."
+    },
+    {
+      "jurisdiction_id": "us-ca-san-francisco",
+      "jurisdiction_name": "San Francisco",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-ca",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_only",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Golden Gate Park paths: Class 1 only, 15 mph limit. Embarcadero: all classes in bike lane, 15 mph recommended. Class 3 prohibited on multi-use paths including Wiggle and Panhandle paths. GGNRA trails follow federal/NPS rules (generally no e-bikes on natural surface trails)."
+      },
+      "helmet_requirements": {
+        "required": "class_3_only",
+        "notes": "Follows state law: Class 3 riders must wear helmet regardless of age. Under 18 requires helmet on all classes."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Follows California state requirements."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No local registration required. City bike registration program available but voluntary."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "Standard California equipment rules apply. City recommends but does not require bells."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Encouraged for commercial deliveries. SFMTA provides commercial loading zone access for cargo bikes.",
+        "conversion_kits": "Must meet state class specifications",
+        "speed_pedelecs": "Treated as Class 3 maximum. Faster vehicles classified as mopeds.",
+        "other": "Shared e-bike programs (Bay Wheels/Lyft) operate under SFMTA permit. E-scooters allowed, regulated by SFMTA permit program. 15 mph limit for e-scooters."
+      },
+      "sources": [
+        {
+          "title": "SFMTA Bicycle Information",
+          "url": "https://www.sfmta.com/getting-around/bike",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "SF Recreation and Parks - Bike Rules",
+          "url": "https://sfrecpark.org/permits-and-reservations/bicycling/",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2016-01-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-ca-los-angeles",
+      "jurisdiction_name": "Los Angeles",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-ca",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "varies_locally",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "LA River bike path: Class 1 and 2 allowed. Marvin Braude (Beach) bike path: Class 1 and 2, 15 mph limit. Venice Beach boardwalk: bicycles/e-bikes prohibited 10am-sunset during summer. Class 3 prohibited on all beach paths and separated bike paths."
+      },
+      "helmet_requirements": {
+        "required": "class_3_only",
+        "notes": "Follows state law. Under 18 requires helmet on all classes."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Follows California state requirements."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No registration required. LAPD offers voluntary bike registration."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "Standard California equipment requirements apply."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules as standard e-bikes of equivalent class",
+        "conversion_kits": "Must meet state class specifications",
+        "speed_pedelecs": "Class 3 is maximum. Higher speeds classified as mopeds.",
+        "other": "E-scooters regulated under city dockless mobility program. Metro Bike Share includes e-bikes. Beach communities (Santa Monica, Venice) may have additional local restrictions."
+      },
+      "sources": [
+        {
+          "title": "LADOT Bicycle Program",
+          "url": "https://ladotbikeprog.org/",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "LA Municipal Code 56.15 - Bicycles",
+          "url": "https://codelibrary.amlegal.com/codes/los_angeles/latest/lamc/0-0-0-134568",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2016-01-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-tx-austin",
+      "jurisdiction_name": "Austin",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-tx",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Ann and Roy Butler Hike and Bike Trail: Class 1 and 2 allowed, 10 mph limit. Barton Creek Greenbelt: e-bikes prohibited on unpaved trails. Sidewalk riding allowed except in downtown core and designated areas. Class 3 restricted to streets and bike lanes."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No city helmet requirement for adults. Strongly recommended. Under 18 should wear helmet per safety guidelines."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 15,
+        "supervision_required_under": null,
+        "notes": "Follows Texas state requirements."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No registration required. Austin Transportation offers voluntary bike registration."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible 500 feet, red rear reflector visible 300 feet required at night."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules as standard e-bikes. Popular for local deliveries.",
+        "conversion_kits": "Must meet state class specifications",
+        "speed_pedelecs": "Class 3 is maximum recognized class.",
+        "other": "E-scooters heavily regulated after 2018 launch. 15 mph limit for e-scooters. Downtown slow zones enforce 8 mph. Shared micromobility (Lime, Bird, Wheels) operate under city permit. 6th Street area has pedestrian zones where all bikes prohibited during peak hours."
+      },
+      "sources": [
+        {
+          "title": "Austin Transportation Bicycle Program",
+          "url": "https://www.austintexas.gov/department/bicycle-program",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Austin Code 12-1-32 - Operation of Bicycles and Mopeds",
+          "url": "https://library.municode.com/tx/austin/codes/code_of_ordinances",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-09-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-co-denver",
+      "jurisdiction_name": "Denver",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-co",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Cherry Creek Trail: Class 1 and 2 allowed, 15 mph limit. South Platte River Trail: Class 1 and 2, 15 mph limit. City Park: 15 mph limit on all paths. Denver expanded e-bike trail access in 2022 to include Class 2. Class 3 restricted to streets."
+      },
+      "helmet_requirements": {
+        "required": "under_18",
+        "notes": "Under 18 must wear helmet on all bikes including e-bikes. Adults not required but recommended."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Follows Colorado state requirements."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No registration required. Denver offers e-bike rebate program for residents."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light, red rear light/reflector required at night."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Eligible for Denver e-bike rebate program with higher rebate amount.",
+        "conversion_kits": "Must meet state class specifications",
+        "speed_pedelecs": "Class 3 maximum. Faster e-bikes require registration as moped.",
+        "other": "Denver e-bike rebate program provides $300-$1400 rebates for e-bike purchases. E-scooters operate under city permit (Lime, Lyft). 15 mph limit for e-scooters on paths, sidewalk riding prohibited. 16th Street Mall pedestrian zone - bicycles prohibited."
+      },
+      "sources": [
+        {
+          "title": "Denver Moves - Bicycles",
+          "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Bicycles",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Denver E-Bike Rebate Program",
+          "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Climate-Action-Sustainability-Resiliency/Programs-Services/E-Bike-Rebate-Program",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2022-05-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-or-portland",
+      "jurisdiction_name": "Portland",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-or",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 1000,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 1000,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 1000,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "Springwater Corridor: Class 1 and 2, 15 mph limit. Eastbank Esplanade: all classes allowed on designated bike path. Forest Park trails: no motorized vehicles including e-bikes on unpaved trails. Downtown sidewalk riding prohibited. Class 3 restricted to roads and bike lanes."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Under 16 must wear helmet on all bikes including e-bikes. No adult helmet requirement."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Oregon allows 1000W motor. No minimum age for Class 1 and 2."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No registration required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front light visible 500 feet, red rear reflector required at night. Oregon requires e-bike to have label with class, speed, wattage."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Popular in Portland. Same rules as standard e-bikes. Many local businesses use for delivery.",
+        "conversion_kits": "Must meet class specifications when installed",
+        "speed_pedelecs": "Class 3 maximum. Higher speed requires moped registration.",
+        "other": "Portland has extensive bike infrastructure. E-scooters operate under PBOT permit. Biketown e-bike share available. Willamette River bridges have varying bike access - check specific bridge rules."
+      },
+      "sources": [
+        {
+          "title": "PBOT Bicycle Information",
+          "url": "https://www.portland.gov/transportation/bicycles",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Oregon E-Bike Law ORS 801.258",
+          "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2017-01-01",
+      "pending_changes": null,
+      "notes": "Parent jurisdiction us-or may not exist in us-states.json. Oregon allows 1000W motors vs 750W federal standard."
+    },
+    {
+      "jurisdiction_id": "us-wa-seattle",
+      "jurisdiction_name": "Seattle",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-wa",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "all_classes",
+        "notes": "Burke-Gilman Trail: Class 1 and 2 allowed, 15 mph speed limit. Elliot Bay Trail: all classes on designated sections. Seattle allows sidewalk riding except in business districts. Alki Beach promenade: 15 mph limit. Class 3 restricted from multi-use trails."
+      },
+      "helmet_requirements": {
+        "required": "all_ages",
+        "notes": "King County (including Seattle) requires helmets for all ages on all bikes including e-bikes. One of the strictest helmet laws in the US."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Washington state requires 16+ for Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No registration required. Seattle offers voluntary bike registration through SPD."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "White front light, red rear light required at night. Bell or similar device required."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules as standard e-bikes of equivalent class",
+        "conversion_kits": "Must meet state class specifications",
+        "speed_pedelecs": "Class 3 maximum. Higher speeds require motorized vehicle registration.",
+        "other": "Lime e-bikes and e-scooters operate under SDOT permit. E-scooter pilot program has 15 mph limit. Downtown core has some restricted bike areas during peak pedestrian times."
+      },
+      "sources": [
+        {
+          "title": "SDOT Bicycle Program",
+          "url": "https://www.seattle.gov/transportation/projects-and-programs/programs/bike-program",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "King County Helmet Law",
+          "url": "https://kingcounty.gov/depts/health/violence-injury-prevention/traffic-safety.aspx",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2018-07-23",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-il-chicago",
+      "jurisdiction_name": "Chicago",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-il",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "class_1_2",
+        "multi_use_trails": "class_1_2",
+        "roads": "all_classes",
+        "sidewalks": "prohibited",
+        "notes": "Lakefront Trail: Class 1 and 2 allowed, 15 mph limit (20 mph limit for regular bikes). 606/Bloomingdale Trail: Class 1 and 2, 15 mph limit. Chicago Riverwalk: bikes and e-bikes prohibited. Class 3 prohibited on all trails and paths."
+      },
+      "helmet_requirements": {
+        "required": "none",
+        "notes": "No helmet requirement in Chicago. Illinois has no state helmet law. Strongly recommended for all riders."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ for Class 3."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "Chicago eliminated bike registration requirement in 2017. No e-bike registration required."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "White front light visible 500 feet, red rear light/reflector required at night. Bell or audible signal required."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules as standard e-bikes. Used by many delivery services.",
+        "conversion_kits": "Must meet state class specifications",
+        "speed_pedelecs": "Class 3 is maximum. Faster requires moped registration.",
+        "other": "Divvy bike share includes e-bikes. E-scooters operate under city pilot program with 15 mph limit. Navy Pier area has special bike restrictions. Some protected bike lanes prohibit e-scooters but allow e-bikes."
+      },
+      "sources": [
+        {
+          "title": "CDOT Bicycling",
+          "url": "https://www.chicago.gov/city/en/depts/cdot/supp_info/bicycling.html",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Chicago Municipal Code 9-52 Bicycles",
+          "url": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2476795",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-01-01",
+      "pending_changes": null
+    },
+    {
+      "jurisdiction_id": "us-dc",
+      "jurisdiction_name": "Washington D.C.",
+      "jurisdiction_type": "district",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-federal",
+      "classification_system": {
+        "system_type": "custom",
+        "classes": [
+          {
+            "class_name": "Motorized Bicycle",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "all_classes",
+        "roads": "all_classes",
+        "sidewalks": "varies_locally",
+        "notes": "E-bikes allowed wherever regular bikes are allowed. National Mall paths: e-bikes allowed on paved paths. Rock Creek Park: e-bikes on paved trails only, not natural surface. Capital Crescent Trail: e-bikes allowed. Sidewalk riding prohibited in central business district."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Under 16 must wear helmet. No adult helmet requirement but strongly recommended."
+      },
+      "age_requirements": {
+        "minimum_age": 16,
+        "minimum_age_class_3": null,
+        "supervision_required_under": null,
+        "notes": "Must be 16+ to operate a motorized bicycle (e-bike). DC does not use three-class system."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No registration required for e-bikes meeting the motorized bicycle definition."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": true,
+        "mirror_required": false,
+        "notes": "White front light, red rear light visible 500 feet required at night. Bell, horn, or audible signal required."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules as standard e-bikes within power/speed limits",
+        "conversion_kits": "Must meet motorized bicycle specifications when installed",
+        "speed_pedelecs": "E-bikes exceeding 20 mph or 750W may be classified as motor vehicles",
+        "other": "Capital Bikeshare includes e-bikes. E-scooters operate under DDOT permit with 10 mph limit in some areas. Federal property (NPS managed) follows federal e-bike rules. Georgetown waterfront has special bike/scooter restrictions."
+      },
+      "sources": [
+        {
+          "title": "DC Code 50-1609 Motorized Bicycles",
+          "url": "https://code.dccouncil.gov/us/dc/council/code/sections/50-1609",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "DDOT Bicycle Program",
+          "url": "https://ddot.dc.gov/page/bicycle-lanes",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2019-01-01",
+      "pending_changes": "DC considering adopting three-class system to align with neighboring Virginia and Maryland."
+    },
+    {
+      "jurisdiction_id": "us-fl-miami",
+      "jurisdiction_name": "Miami",
+      "jurisdiction_type": "city",
+      "country_code": "US",
+      "parent_jurisdiction_id": "us-fl",
+      "classification_system": {
+        "system_type": "us_three_class",
+        "classes": [
+          {
+            "class_name": "Class 1",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          },
+          {
+            "class_name": "Class 2",
+            "max_speed_mph": 20,
+            "max_speed_kmh": 32,
+            "max_power_watts": 750,
+            "throttle_allowed": true,
+            "pedal_assist_required": false
+          },
+          {
+            "class_name": "Class 3",
+            "max_speed_mph": 28,
+            "max_speed_kmh": 45,
+            "max_power_watts": 750,
+            "throttle_allowed": false,
+            "pedal_assist_required": true
+          }
+        ]
+      },
+      "where_allowed": {
+        "bike_lanes": "all_classes",
+        "bike_paths": "all_classes",
+        "multi_use_trails": "all_classes",
+        "roads": "all_classes",
+        "sidewalks": "class_1_2",
+        "notes": "Miami Beach boardwalk/Ocean Drive area: e-bikes restricted during peak hours (varies seasonally). Venetian Causeway: e-bikes allowed. Key Biscayne: e-bikes allowed on Rickenbacker Causeway path. M-Path (Metrorail path): e-bikes allowed. Sidewalk riding generally allowed outside business districts but use caution."
+      },
+      "helmet_requirements": {
+        "required": "under_16",
+        "notes": "Under 16 must wear helmet per Florida state law. No adult requirement."
+      },
+      "age_requirements": {
+        "minimum_age": null,
+        "minimum_age_class_3": 16,
+        "supervision_required_under": null,
+        "notes": "Follows Florida state requirements."
+      },
+      "licensing_registration": {
+        "license_required": false,
+        "registration_required": false,
+        "insurance_required": false,
+        "license_type": null,
+        "notes": "No registration required. Florida law preempts local registration requirements."
+      },
+      "equipment_requirements": {
+        "lights_required": true,
+        "reflectors_required": true,
+        "bell_horn_required": false,
+        "mirror_required": false,
+        "notes": "White front lamp, red rear lamp/reflector required at night."
+      },
+      "special_rules": {
+        "cargo_ebikes": "Same rules as standard e-bikes. Popular for tourist areas and food delivery.",
+        "conversion_kits": "Must meet state class specifications",
+        "speed_pedelecs": "Class 3 is maximum recognized class.",
+        "other": "E-scooters very popular in Miami Beach and Brickell. City regulates through permit system. Citi Bike Miami includes e-bikes. South Beach entertainment district has variable bike/scooter restrictions based on time and special events. Baywalk areas have speed limits for all bikes."
+      },
+      "sources": [
+        {
+          "title": "City of Miami Bicycle/Pedestrian Program",
+          "url": "https://www.miamigov.com/My-Government/Departments/Department-of-Resilience-and-Public-Works/Transportation/Bicycle-Pedestrian",
+          "accessed_date": "2025-01-27"
+        },
+        {
+          "title": "Florida Statute 316.003 - E-Bike Definition",
+          "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.003.html",
+          "accessed_date": "2025-01-27"
+        }
+      ],
+      "last_updated": "2025-01-27",
+      "effective_date": "2020-07-01",
+      "pending_changes": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "road",
+  "count": 3,
+  "products": [
+    {
+      "product_id": "rad-power-bikes-radster-2026",
+      "brand": "Rad Power Bikes",
+      "model": "Radster",
+      "year": 2026,
+      "msrp": 1599
+    },
+    {
+      "product_id": "aventon-pace-4-2026",
+      "brand": "Aventon",
+      "model": "Pace 4",
+      "year": 2026,
+      "msrp": 1799
+    },
+    {
+      "product_id": "aventon-level-2026",
+      "brand": "Aventon",
+      "model": "Level",
+      "year": 2026,
+      "msrp": 1899
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "cruiser",
+  "count": 2,
+  "products": [
+    {
+      "product_id": "aventon-soltera-2026",
+      "brand": "Aventon",
+      "model": "Soltera",
+      "year": 2026,
+      "msrp": 1199
+    },
+    {
+      "product_id": "aventon-pace-500-2026",
+      "brand": "Aventon",
+      "model": "Pace 500",
+      "year": 2026,
+      "msrp": 1499
+    }
+  ]
+}
